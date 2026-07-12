@@ -1,0 +1,30 @@
+{
+  "id": "visual-qa-inspector",
+  "title": "Visual Qa Inspector App",
+  "industry": "Manufacturing & Industrial",
+  "industryId": "manufacturing-industrial",
+  "specialization": "Visual Qa Inspector",
+  "sourcePlatformGroup": "manufacturing-industrial-platform",
+  "sources": [
+    "AIAssemblyLineVisualInspector",
+    "AIManufacturingOps",
+    "AIPredictiveMaintenance",
+    "AIVisualQAInspector"
+  ],
+  "featureCount": 434,
+  "candidateFeatureCount": 486,
+  "eliminatedSimilarFeatures": 52,
+  "evidenceCount": 1106,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 1,
+    "seededTables": 12,
+    "seededRows": 228
+  },
+  "visibleFeatureCount": 25,
+  "featureVisibilityMode": "seeded-or-ai"
+}
