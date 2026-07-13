@@ -1,0 +1,841 @@
+{
+  "version": 1,
+  "appId": "visual-qa-inspector",
+  "resources": [
+    {
+      "name": "asset_hierarchy",
+      "type": "table",
+      "workflowId": "asset-registry"
+    },
+    {
+      "name": "asset_criticality",
+      "type": "table",
+      "workflowId": "asset-registry"
+    },
+    {
+      "name": "asset_warranty",
+      "type": "table",
+      "workflowId": "asset-registry"
+    },
+    {
+      "name": "sensor_ingestion_batches",
+      "type": "table",
+      "workflowId": "sensor-ingestion"
+    },
+    {
+      "name": "sensor_quality_events",
+      "type": "table",
+      "workflowId": "sensor-ingestion"
+    },
+    {
+      "name": "anomaly_events",
+      "type": "table",
+      "workflowId": "anomaly-detection"
+    },
+    {
+      "name": "anomaly_explanations",
+      "type": "table",
+      "workflowId": "anomaly-detection"
+    },
+    {
+      "name": "predictive_schedule_recommendations",
+      "type": "table",
+      "workflowId": "predictive-maintenance-scheduling"
+    },
+    {
+      "name": "maintenance_window_constraints",
+      "type": "table",
+      "workflowId": "predictive-maintenance-scheduling"
+    },
+    {
+      "name": "generated_work_orders",
+      "type": "table",
+      "workflowId": "work-order-generation"
+    },
+    {
+      "name": "work_order_checklists",
+      "type": "table",
+      "workflowId": "work-order-generation"
+    },
+    {
+      "name": "parts_forecasts",
+      "type": "table",
+      "workflowId": "parts-inventory-forecasting"
+    },
+    {
+      "name": "parts_reorder_recommendations",
+      "type": "table",
+      "workflowId": "parts-inventory-forecasting"
+    },
+    {
+      "name": "downtime_cost_metrics",
+      "type": "view",
+      "workflowId": "downtime-cost-dashboard"
+    },
+    {
+      "name": "maintenance_roi_metrics",
+      "type": "view",
+      "workflowId": "downtime-cost-dashboard"
+    },
+    {
+      "name": "technician_checklists",
+      "type": "table",
+      "workflowId": "technician-mobile-checklist"
+    },
+    {
+      "name": "technician_checklist_items",
+      "type": "table",
+      "workflowId": "technician-mobile-checklist"
+    },
+    {
+      "name": "field_uploads",
+      "type": "table",
+      "workflowId": "technician-mobile-checklist"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "asset-registry",
+      "title": "Asset Registry",
+      "description": "Register production assets, criticality, ownership, warranty coverage, and maintenance context before monitoring begins.",
+      "fields": [
+        {
+          "key": "assetName",
+          "label": "Asset name",
+          "type": "text",
+          "required": true,
+          "default": "Line 2 spindle press"
+        },
+        {
+          "key": "assetClass",
+          "label": "Asset class",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Press",
+            "Conveyor",
+            "Pump",
+            "Robot",
+            "Compressor"
+          ],
+          "default": "Press"
+        },
+        {
+          "key": "criticality",
+          "label": "Criticality",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ],
+          "default": "High"
+        },
+        {
+          "key": "site",
+          "label": "Site",
+          "type": "text",
+          "required": true,
+          "default": "Detroit Plant A"
+        },
+        {
+          "key": "warrantyStatus",
+          "label": "Warranty status",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Unknown",
+            "Active",
+            "Expired"
+          ],
+          "default": "Active"
+        }
+      ],
+      "states": [
+        "draft",
+        "validated",
+        "active",
+        "retired"
+      ],
+      "transitions": [
+        {
+          "id": "asset-registry-validated",
+          "label": "Move to validated",
+          "from": [
+            "draft"
+          ],
+          "to": "validated"
+        },
+        {
+          "id": "asset-registry-active",
+          "label": "Move to active",
+          "from": [
+            "validated"
+          ],
+          "to": "active"
+        },
+        {
+          "id": "asset-registry-retired",
+          "label": "Move to retired",
+          "from": [
+            "active"
+          ],
+          "to": "retired"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "asset-registry-demo",
+          "state": "draft",
+          "assetName": "Line 2 spindle press",
+          "assetClass": "Press",
+          "criticality": "High",
+          "site": "Detroit Plant A",
+          "warrantyStatus": "Active"
+        }
+      ]
+    },
+    {
+      "id": "sensor-ingestion",
+      "title": "Sensor Ingestion",
+      "description": "Stage a local or sandbox sensor batch, review signal quality, and accept or reject it for downstream analysis.",
+      "fields": [
+        {
+          "key": "assetId",
+          "label": "Asset reference",
+          "type": "text",
+          "required": true,
+          "default": "ASSET-PRESS-002"
+        },
+        {
+          "key": "provider",
+          "label": "Provider or adapter",
+          "type": "text",
+          "required": true,
+          "default": "Local CSV fixture"
+        },
+        {
+          "key": "signalTypes",
+          "label": "Signal types",
+          "type": "text",
+          "required": true,
+          "default": "vibration, temperature, current"
+        },
+        {
+          "key": "sampleCount",
+          "label": "Sample count",
+          "type": "number",
+          "required": true,
+          "default": 1440
+        },
+        {
+          "key": "qualityScore",
+          "label": "Quality score",
+          "type": "number",
+          "required": true,
+          "default": 97
+        }
+      ],
+      "states": [
+        "received",
+        "quality_review",
+        "accepted",
+        "rejected"
+      ],
+      "transitions": [
+        {
+          "id": "sensor-ingestion-quality_review",
+          "label": "Move to quality review",
+          "from": [
+            "received"
+          ],
+          "to": "quality_review"
+        },
+        {
+          "id": "sensor-ingestion-accepted",
+          "label": "Move to accepted",
+          "from": [
+            "quality_review"
+          ],
+          "to": "accepted"
+        },
+        {
+          "id": "sensor-ingestion-rejected",
+          "label": "Move to rejected",
+          "from": [
+            "accepted"
+          ],
+          "to": "rejected"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "sensor-ingestion-demo",
+          "state": "received",
+          "assetId": "ASSET-PRESS-002",
+          "provider": "Local CSV fixture",
+          "signalTypes": "vibration, temperature, current",
+          "sampleCount": 1440,
+          "qualityScore": 97
+        }
+      ]
+    },
+    {
+      "id": "anomaly-detection",
+      "title": "Anomaly Detection",
+      "description": "Analyze accepted readings, capture explainable anomaly evidence, and route confirmed findings for maintenance action.",
+      "fields": [
+        {
+          "key": "assetId",
+          "label": "Asset reference",
+          "type": "text",
+          "required": true,
+          "default": "ASSET-PRESS-002"
+        },
+        {
+          "key": "anomalyType",
+          "label": "Anomaly type",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Bearing vibration",
+            "Thermal drift",
+            "Current spike",
+            "Pressure loss"
+          ],
+          "default": "Bearing vibration"
+        },
+        {
+          "key": "severity",
+          "label": "Severity",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ],
+          "default": "High"
+        },
+        {
+          "key": "confidence",
+          "label": "Confidence percent",
+          "type": "number",
+          "required": true,
+          "default": 91
+        },
+        {
+          "key": "evidence",
+          "label": "Evidence summary",
+          "type": "textarea",
+          "required": true,
+          "default": "RMS vibration exceeded the local baseline for 18 minutes."
+        }
+      ],
+      "states": [
+        "detected",
+        "triaged",
+        "confirmed",
+        "resolved"
+      ],
+      "transitions": [
+        {
+          "id": "anomaly-detection-triaged",
+          "label": "Move to triaged",
+          "from": [
+            "detected"
+          ],
+          "to": "triaged"
+        },
+        {
+          "id": "anomaly-detection-confirmed",
+          "label": "Move to confirmed",
+          "from": [
+            "triaged"
+          ],
+          "to": "confirmed"
+        },
+        {
+          "id": "anomaly-detection-resolved",
+          "label": "Move to resolved",
+          "from": [
+            "confirmed"
+          ],
+          "to": "resolved"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "anomaly-detection-demo",
+          "state": "detected",
+          "assetId": "ASSET-PRESS-002",
+          "anomalyType": "Bearing vibration",
+          "severity": "High",
+          "confidence": 91,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes."
+        }
+      ]
+    },
+    {
+      "id": "predictive-maintenance-scheduling",
+      "title": "Predictive Maintenance Scheduling",
+      "description": "Convert a confirmed failure risk into a reviewed recommendation that respects production and maintenance-window constraints.",
+      "fields": [
+        {
+          "key": "assetId",
+          "label": "Asset reference",
+          "type": "text",
+          "required": true,
+          "default": "ASSET-PRESS-002"
+        },
+        {
+          "key": "failureMode",
+          "label": "Predicted failure mode",
+          "type": "text",
+          "required": true,
+          "default": "Drive-end bearing wear"
+        },
+        {
+          "key": "recommendedDate",
+          "label": "Recommended service date",
+          "type": "date",
+          "required": true,
+          "default": "2026-07-18"
+        },
+        {
+          "key": "productionConstraint",
+          "label": "Production constraint",
+          "type": "text",
+          "required": true,
+          "default": "Avoid weekday first shift"
+        },
+        {
+          "key": "riskIfDeferred",
+          "label": "Risk if deferred",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ],
+          "default": "High"
+        }
+      ],
+      "states": [
+        "proposed",
+        "reviewed",
+        "approved",
+        "scheduled"
+      ],
+      "transitions": [
+        {
+          "id": "predictive-maintenance-scheduling-reviewed",
+          "label": "Move to reviewed",
+          "from": [
+            "proposed"
+          ],
+          "to": "reviewed"
+        },
+        {
+          "id": "predictive-maintenance-scheduling-approved",
+          "label": "Move to approved",
+          "from": [
+            "reviewed"
+          ],
+          "to": "approved"
+        },
+        {
+          "id": "predictive-maintenance-scheduling-scheduled",
+          "label": "Move to scheduled",
+          "from": [
+            "approved"
+          ],
+          "to": "scheduled"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "predictive-maintenance-scheduling-demo",
+          "state": "proposed",
+          "assetId": "ASSET-PRESS-002",
+          "failureMode": "Drive-end bearing wear",
+          "recommendedDate": "2026-07-18",
+          "productionConstraint": "Avoid weekday first shift",
+          "riskIfDeferred": "High"
+        }
+      ]
+    },
+    {
+      "id": "work-order-generation",
+      "title": "Work Order Generation",
+      "description": "Prepare a maintenance work order and checklist for authorized local review without claiming dispatch to an external CMMS.",
+      "fields": [
+        {
+          "key": "assetId",
+          "label": "Asset reference",
+          "type": "text",
+          "required": true,
+          "default": "ASSET-PRESS-002"
+        },
+        {
+          "key": "workType",
+          "label": "Work type",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Inspection",
+            "Preventive",
+            "Corrective"
+          ],
+          "default": "Corrective"
+        },
+        {
+          "key": "priority",
+          "label": "Priority",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Routine",
+            "Priority",
+            "Urgent"
+          ],
+          "default": "Urgent"
+        },
+        {
+          "key": "checklist",
+          "label": "Checklist",
+          "type": "textarea",
+          "required": true,
+          "default": "Lockout; inspect bearing; replace if out of tolerance; verify vibration."
+        },
+        {
+          "key": "externalStatus",
+          "label": "External CMMS status",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Not configured",
+            "Needs credentials",
+            "Test ready",
+            "Blocked"
+          ],
+          "default": "Not configured"
+        }
+      ],
+      "states": [
+        "draft",
+        "authorized",
+        "in_progress",
+        "completed"
+      ],
+      "transitions": [
+        {
+          "id": "work-order-generation-authorized",
+          "label": "Move to authorized",
+          "from": [
+            "draft"
+          ],
+          "to": "authorized"
+        },
+        {
+          "id": "work-order-generation-in_progress",
+          "label": "Move to in progress",
+          "from": [
+            "authorized"
+          ],
+          "to": "in_progress"
+        },
+        {
+          "id": "work-order-generation-completed",
+          "label": "Move to completed",
+          "from": [
+            "in_progress"
+          ],
+          "to": "completed"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "work-order-generation-demo",
+          "state": "draft",
+          "assetId": "ASSET-PRESS-002",
+          "workType": "Corrective",
+          "priority": "Urgent",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration.",
+          "externalStatus": "Not configured"
+        }
+      ]
+    },
+    {
+      "id": "parts-inventory-forecasting",
+      "title": "Parts Inventory Forecasting",
+      "description": "Forecast parts demand, review stock risk, and record an approved reorder recommendation for local planning.",
+      "fields": [
+        {
+          "key": "partNumber",
+          "label": "Part number",
+          "type": "text",
+          "required": true,
+          "default": "BRG-6208-2RS"
+        },
+        {
+          "key": "forecastDemand",
+          "label": "Forecast demand",
+          "type": "number",
+          "required": true,
+          "default": 6
+        },
+        {
+          "key": "onHand",
+          "label": "On-hand quantity",
+          "type": "number",
+          "required": true,
+          "default": 2
+        },
+        {
+          "key": "leadTimeDays",
+          "label": "Lead time days",
+          "type": "number",
+          "required": true,
+          "default": 14
+        },
+        {
+          "key": "supplierStatus",
+          "label": "Supplier integration status",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Not configured",
+            "Needs credentials",
+            "Test ready",
+            "Blocked"
+          ],
+          "default": "Not configured"
+        }
+      ],
+      "states": [
+        "forecasted",
+        "reviewed",
+        "approved",
+        "ordered"
+      ],
+      "transitions": [
+        {
+          "id": "parts-inventory-forecasting-reviewed",
+          "label": "Move to reviewed",
+          "from": [
+            "forecasted"
+          ],
+          "to": "reviewed"
+        },
+        {
+          "id": "parts-inventory-forecasting-approved",
+          "label": "Move to approved",
+          "from": [
+            "reviewed"
+          ],
+          "to": "approved"
+        },
+        {
+          "id": "parts-inventory-forecasting-ordered",
+          "label": "Move to ordered",
+          "from": [
+            "approved"
+          ],
+          "to": "ordered"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "parts-inventory-forecasting-demo",
+          "state": "forecasted",
+          "partNumber": "BRG-6208-2RS",
+          "forecastDemand": 6,
+          "onHand": 2,
+          "leadTimeDays": 14,
+          "supplierStatus": "Not configured"
+        }
+      ]
+    },
+    {
+      "id": "downtime-cost-dashboard",
+      "title": "Downtime Cost Dashboard",
+      "description": "Calculate, review, and publish local downtime and maintenance ROI metrics for operational decisions.",
+      "fields": [
+        {
+          "key": "site",
+          "label": "Site",
+          "type": "text",
+          "required": true,
+          "default": "Detroit Plant A"
+        },
+        {
+          "key": "period",
+          "label": "Reporting period",
+          "type": "text",
+          "required": true,
+          "default": "2026-Q3"
+        },
+        {
+          "key": "downtimeHours",
+          "label": "Downtime hours",
+          "type": "number",
+          "required": true,
+          "default": 11.5
+        },
+        {
+          "key": "estimatedCost",
+          "label": "Estimated downtime cost",
+          "type": "number",
+          "required": true,
+          "default": 28750
+        },
+        {
+          "key": "avoidedCost",
+          "label": "Estimated avoided cost",
+          "type": "number",
+          "required": true,
+          "default": 42000
+        }
+      ],
+      "states": [
+        "calculating",
+        "reviewed",
+        "published",
+        "archived"
+      ],
+      "transitions": [
+        {
+          "id": "downtime-cost-dashboard-reviewed",
+          "label": "Move to reviewed",
+          "from": [
+            "calculating"
+          ],
+          "to": "reviewed"
+        },
+        {
+          "id": "downtime-cost-dashboard-published",
+          "label": "Move to published",
+          "from": [
+            "reviewed"
+          ],
+          "to": "published"
+        },
+        {
+          "id": "downtime-cost-dashboard-archived",
+          "label": "Move to archived",
+          "from": [
+            "published"
+          ],
+          "to": "archived"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "downtime-cost-dashboard-demo",
+          "state": "calculating",
+          "site": "Detroit Plant A",
+          "period": "2026-Q3",
+          "downtimeHours": 11.5,
+          "estimatedCost": 28750,
+          "avoidedCost": 42000
+        }
+      ]
+    },
+    {
+      "id": "technician-mobile-checklist",
+      "title": "Technician Mobile Checklist",
+      "description": "Assign technician steps, capture field evidence, and complete a locally tracked maintenance checklist.",
+      "fields": [
+        {
+          "key": "workOrderId",
+          "label": "Work order reference",
+          "type": "text",
+          "required": true,
+          "default": "WO-DEMO-1042"
+        },
+        {
+          "key": "technician",
+          "label": "Technician",
+          "type": "text",
+          "required": true,
+          "default": "Demo Technician"
+        },
+        {
+          "key": "dueDate",
+          "label": "Due date",
+          "type": "date",
+          "required": true,
+          "default": "2026-07-18"
+        },
+        {
+          "key": "safetySteps",
+          "label": "Safety steps",
+          "type": "textarea",
+          "required": true,
+          "default": "Apply LOTO and verify zero energy before inspection."
+        },
+        {
+          "key": "uploadStatus",
+          "label": "Field upload status",
+          "type": "select",
+          "required": true,
+          "options": [
+            "No evidence",
+            "Local fixture",
+            "Ready for review"
+          ],
+          "default": "Local fixture"
+        }
+      ],
+      "states": [
+        "assigned",
+        "in_progress",
+        "evidence_review",
+        "completed"
+      ],
+      "transitions": [
+        {
+          "id": "technician-mobile-checklist-in_progress",
+          "label": "Move to in progress",
+          "from": [
+            "assigned"
+          ],
+          "to": "in_progress"
+        },
+        {
+          "id": "technician-mobile-checklist-evidence_review",
+          "label": "Move to evidence review",
+          "from": [
+            "in_progress"
+          ],
+          "to": "evidence_review"
+        },
+        {
+          "id": "technician-mobile-checklist-completed",
+          "label": "Move to completed",
+          "from": [
+            "evidence_review"
+          ],
+          "to": "completed"
+        }
+      ],
+      "seeds": [
+        {
+          "id": "technician-mobile-checklist-demo",
+          "state": "assigned",
+          "workOrderId": "WO-DEMO-1042",
+          "technician": "Demo Technician",
+          "dueDate": "2026-07-18",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection.",
+          "uploadStatus": "Local fixture"
+        }
+      ]
+    }
+  ]
+}
