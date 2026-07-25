@@ -189,136 +189,136 @@
         {
           "id": "asset-registry-001",
           "state": "draft",
-          "assetName": "Line 2 spindle press — North Region — North Region",
+          "assetName": "Line 2 spindle press — North Region — North Region — North Region — North Region — North Region",
           "assetClass": "Press",
           "criticality": "Low",
-          "site": "Detroit Plant A — North Region — North Region",
+          "site": "Detroit Plant A — North Region — North Region — North Region — North Region — North Region",
           "warrantyStatus": "Unknown"
         },
         {
           "id": "asset-registry-002",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Enterprise Account — Enterprise Account",
+          "assetName": "Line 2 spindle press — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "assetClass": "Conveyor",
           "criticality": "Medium",
-          "site": "Detroit Plant A — Enterprise Account — Enterprise Account",
+          "site": "Detroit Plant A — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "warrantyStatus": "Active"
         },
         {
           "id": "asset-registry-003",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Quarterly Cycle — Quarterly Cycle",
+          "assetName": "Line 2 spindle press — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "assetClass": "Pump",
           "criticality": "High",
-          "site": "Detroit Plant A — Quarterly Cycle — Quarterly Cycle",
+          "site": "Detroit Plant A — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "warrantyStatus": "Expired"
         },
         {
           "id": "asset-registry-004",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Priority Queue — Priority Queue",
+          "assetName": "Line 2 spindle press — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "assetClass": "Robot",
           "criticality": "Critical",
-          "site": "Detroit Plant A — Priority Queue — Priority Queue",
+          "site": "Detroit Plant A — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "warrantyStatus": "Unknown"
         },
         {
           "id": "asset-registry-005",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Operations Review — Operations Review",
+          "assetName": "Line 2 spindle press — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "assetClass": "Compressor",
           "criticality": "Low",
-          "site": "Detroit Plant A — Operations Review — Operations Review",
+          "site": "Detroit Plant A — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "warrantyStatus": "Active"
         },
         {
           "id": "asset-registry-006",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Customer Request — Customer Request",
+          "assetName": "Line 2 spindle press — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "assetClass": "Press",
           "criticality": "Medium",
-          "site": "Detroit Plant A — Customer Request — Customer Request",
+          "site": "Detroit Plant A — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "warrantyStatus": "Expired"
         },
         {
           "id": "asset-registry-007",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Compliance Check — Compliance Check",
+          "assetName": "Line 2 spindle press — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "assetClass": "Conveyor",
           "criticality": "High",
-          "site": "Detroit Plant A — Compliance Check — Compliance Check",
+          "site": "Detroit Plant A — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "warrantyStatus": "Unknown"
         },
         {
           "id": "asset-registry-008",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Service Window — Service Window",
+          "assetName": "Line 2 spindle press — Service Window — Service Window — Service Window — Service Window — Service Window",
           "assetClass": "Pump",
           "criticality": "Critical",
-          "site": "Detroit Plant A — Service Window — Service Window",
+          "site": "Detroit Plant A — Service Window — Service Window — Service Window — Service Window — Service Window",
           "warrantyStatus": "Active"
         },
         {
           "id": "asset-registry-009",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Quality Sample — Quality Sample",
+          "assetName": "Line 2 spindle press — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "assetClass": "Robot",
           "criticality": "Low",
-          "site": "Detroit Plant A — Quality Sample — Quality Sample",
+          "site": "Detroit Plant A — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "warrantyStatus": "Expired"
         },
         {
           "id": "asset-registry-010",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Management Review — Management Review",
+          "assetName": "Line 2 spindle press — Management Review — Management Review — Management Review — Management Review — Management Review",
           "assetClass": "Compressor",
           "criticality": "Medium",
-          "site": "Detroit Plant A — Management Review — Management Review",
+          "site": "Detroit Plant A — Management Review — Management Review — Management Review — Management Review — Management Review",
           "warrantyStatus": "Unknown"
         },
         {
           "id": "asset-registry-011",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Exception Follow-up — Exception Follow-up",
+          "assetName": "Line 2 spindle press — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "assetClass": "Press",
           "criticality": "High",
-          "site": "Detroit Plant A — Exception Follow-up — Exception Follow-up",
+          "site": "Detroit Plant A — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "warrantyStatus": "Active"
         },
         {
           "id": "asset-registry-012",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Evidence Package — Evidence Package",
+          "assetName": "Line 2 spindle press — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "assetClass": "Conveyor",
           "criticality": "Critical",
-          "site": "Detroit Plant A — Evidence Package — Evidence Package",
+          "site": "Detroit Plant A — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "warrantyStatus": "Expired"
         },
         {
           "id": "asset-registry-013",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Planning Cycle — Planning Cycle",
+          "assetName": "Line 2 spindle press — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "assetClass": "Pump",
           "criticality": "Low",
-          "site": "Detroit Plant A — Planning Cycle — Planning Cycle",
+          "site": "Detroit Plant A — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "warrantyStatus": "Unknown"
         },
         {
           "id": "asset-registry-014",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Performance Review — Performance Review",
+          "assetName": "Line 2 spindle press — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "assetClass": "Robot",
           "criticality": "Medium",
-          "site": "Detroit Plant A — Performance Review — Performance Review",
+          "site": "Detroit Plant A — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "warrantyStatus": "Active"
         },
         {
           "id": "asset-registry-015",
           "state": "draft",
-          "assetName": "Line 2 spindle press — Final Verification — Final Verification",
+          "assetName": "Line 2 spindle press — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "assetClass": "Compressor",
           "criticality": "High",
-          "site": "Detroit Plant A — Final Verification — Final Verification",
+          "site": "Detroit Plant A — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "warrantyStatus": "Expired"
         }
       ]
@@ -401,8 +401,8 @@
           "id": "sensor-ingestion-001",
           "state": "received",
           "assetId": "VISUAL-QA--0001",
-          "provider": "Local CSV fixture — North Region — North Region",
-          "signalTypes": "vibration, temperature, current — North Region — North Region",
+          "provider": "Local CSV fixture — North Region — North Region — North Region — North Region — North Region",
+          "signalTypes": "vibration, temperature, current — North Region — North Region — North Region — North Region — North Region",
           "sampleCount": 1440.0,
           "qualityScore": 97.0
         },
@@ -410,127 +410,127 @@
           "id": "sensor-ingestion-002",
           "state": "received",
           "assetId": "VISUAL-QA--0002",
-          "provider": "Local CSV fixture — Enterprise Account — Enterprise Account",
-          "signalTypes": "vibration, temperature, current — Enterprise Account — Enterprise Account",
-          "sampleCount": 1442.0,
-          "qualityScore": 99.0
+          "provider": "Local CSV fixture — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "signalTypes": "vibration, temperature, current — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "sampleCount": 1445.0,
+          "qualityScore": 102.0
         },
         {
           "id": "sensor-ingestion-003",
           "state": "received",
           "assetId": "VISUAL-QA--0003",
-          "provider": "Local CSV fixture — Quarterly Cycle — Quarterly Cycle",
-          "signalTypes": "vibration, temperature, current — Quarterly Cycle — Quarterly Cycle",
-          "sampleCount": 1444.0,
-          "qualityScore": 101.0
+          "provider": "Local CSV fixture — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
+          "signalTypes": "vibration, temperature, current — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
+          "sampleCount": 1450.0,
+          "qualityScore": 107.0
         },
         {
           "id": "sensor-ingestion-004",
           "state": "received",
           "assetId": "VISUAL-QA--0004",
-          "provider": "Local CSV fixture — Priority Queue — Priority Queue",
-          "signalTypes": "vibration, temperature, current — Priority Queue — Priority Queue",
-          "sampleCount": 1446.0,
-          "qualityScore": 103.0
+          "provider": "Local CSV fixture — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "signalTypes": "vibration, temperature, current — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "sampleCount": 1455.0,
+          "qualityScore": 112.0
         },
         {
           "id": "sensor-ingestion-005",
           "state": "received",
           "assetId": "VISUAL-QA--0005",
-          "provider": "Local CSV fixture — Operations Review — Operations Review",
-          "signalTypes": "vibration, temperature, current — Operations Review — Operations Review",
-          "sampleCount": 1448.0,
-          "qualityScore": 105.0
+          "provider": "Local CSV fixture — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
+          "signalTypes": "vibration, temperature, current — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
+          "sampleCount": 1460.0,
+          "qualityScore": 117.0
         },
         {
           "id": "sensor-ingestion-006",
           "state": "received",
           "assetId": "VISUAL-QA--0006",
-          "provider": "Local CSV fixture — Customer Request — Customer Request",
-          "signalTypes": "vibration, temperature, current — Customer Request — Customer Request",
-          "sampleCount": 1450.0,
-          "qualityScore": 107.0
+          "provider": "Local CSV fixture — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "signalTypes": "vibration, temperature, current — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "sampleCount": 1465.0,
+          "qualityScore": 122.0
         },
         {
           "id": "sensor-ingestion-007",
           "state": "received",
           "assetId": "VISUAL-QA--0007",
-          "provider": "Local CSV fixture — Compliance Check — Compliance Check",
-          "signalTypes": "vibration, temperature, current — Compliance Check — Compliance Check",
-          "sampleCount": 1452.0,
-          "qualityScore": 109.0
+          "provider": "Local CSV fixture — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "signalTypes": "vibration, temperature, current — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "sampleCount": 1470.0,
+          "qualityScore": 127.0
         },
         {
           "id": "sensor-ingestion-008",
           "state": "received",
           "assetId": "VISUAL-QA--0008",
-          "provider": "Local CSV fixture — Service Window — Service Window",
-          "signalTypes": "vibration, temperature, current — Service Window — Service Window",
-          "sampleCount": 1454.0,
-          "qualityScore": 111.0
+          "provider": "Local CSV fixture — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "signalTypes": "vibration, temperature, current — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "sampleCount": 1475.0,
+          "qualityScore": 132.0
         },
         {
           "id": "sensor-ingestion-009",
           "state": "received",
           "assetId": "VISUAL-QA--0009",
-          "provider": "Local CSV fixture — Quality Sample — Quality Sample",
-          "signalTypes": "vibration, temperature, current — Quality Sample — Quality Sample",
-          "sampleCount": 1456.0,
-          "qualityScore": 113.0
+          "provider": "Local CSV fixture — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "signalTypes": "vibration, temperature, current — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "sampleCount": 1480.0,
+          "qualityScore": 137.0
         },
         {
           "id": "sensor-ingestion-010",
           "state": "received",
           "assetId": "VISUAL-QA--0010",
-          "provider": "Local CSV fixture — Management Review — Management Review",
-          "signalTypes": "vibration, temperature, current — Management Review — Management Review",
-          "sampleCount": 1458.0,
-          "qualityScore": 115.0
+          "provider": "Local CSV fixture — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "signalTypes": "vibration, temperature, current — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "sampleCount": 1485.0,
+          "qualityScore": 142.0
         },
         {
           "id": "sensor-ingestion-011",
           "state": "received",
           "assetId": "VISUAL-QA--0011",
-          "provider": "Local CSV fixture — Exception Follow-up — Exception Follow-up",
-          "signalTypes": "vibration, temperature, current — Exception Follow-up — Exception Follow-up",
-          "sampleCount": 1460.0,
-          "qualityScore": 117.0
+          "provider": "Local CSV fixture — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "signalTypes": "vibration, temperature, current — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "sampleCount": 1490.0,
+          "qualityScore": 147.0
         },
         {
           "id": "sensor-ingestion-012",
           "state": "received",
           "assetId": "VISUAL-QA--0012",
-          "provider": "Local CSV fixture — Evidence Package — Evidence Package",
-          "signalTypes": "vibration, temperature, current — Evidence Package — Evidence Package",
-          "sampleCount": 1462.0,
-          "qualityScore": 119.0
+          "provider": "Local CSV fixture — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "signalTypes": "vibration, temperature, current — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "sampleCount": 1495.0,
+          "qualityScore": 152.0
         },
         {
           "id": "sensor-ingestion-013",
           "state": "received",
           "assetId": "VISUAL-QA--0013",
-          "provider": "Local CSV fixture — Planning Cycle — Planning Cycle",
-          "signalTypes": "vibration, temperature, current — Planning Cycle — Planning Cycle",
-          "sampleCount": 1464.0,
-          "qualityScore": 121.0
+          "provider": "Local CSV fixture — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "signalTypes": "vibration, temperature, current — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "sampleCount": 1500.0,
+          "qualityScore": 157.0
         },
         {
           "id": "sensor-ingestion-014",
           "state": "received",
           "assetId": "VISUAL-QA--0014",
-          "provider": "Local CSV fixture — Performance Review — Performance Review",
-          "signalTypes": "vibration, temperature, current — Performance Review — Performance Review",
-          "sampleCount": 1466.0,
-          "qualityScore": 123.0
+          "provider": "Local CSV fixture — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "signalTypes": "vibration, temperature, current — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "sampleCount": 1505.0,
+          "qualityScore": 162.0
         },
         {
           "id": "sensor-ingestion-015",
           "state": "received",
           "assetId": "VISUAL-QA--0015",
-          "provider": "Local CSV fixture — Final Verification — Final Verification",
-          "signalTypes": "vibration, temperature, current — Final Verification — Final Verification",
-          "sampleCount": 1468.0,
-          "qualityScore": 125.0
+          "provider": "Local CSV fixture — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "signalTypes": "vibration, temperature, current — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "sampleCount": 1510.0,
+          "qualityScore": 167.0
         }
       ]
     },
@@ -627,7 +627,7 @@
           "anomalyType": "Bearing vibration",
           "severity": "Low",
           "confidence": 91.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — North Region — North Region"
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — North Region — North Region — North Region — North Region — North Region"
         },
         {
           "id": "anomaly-detection-002",
@@ -635,8 +635,8 @@
           "assetId": "VISUAL-QA--0002",
           "anomalyType": "Thermal drift",
           "severity": "Medium",
-          "confidence": 93.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Enterprise Account — Enterprise Account"
+          "confidence": 96.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "anomaly-detection-003",
@@ -644,8 +644,8 @@
           "assetId": "VISUAL-QA--0003",
           "anomalyType": "Current spike",
           "severity": "High",
-          "confidence": 95.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Quarterly Cycle — Quarterly Cycle"
+          "confidence": 101.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "anomaly-detection-004",
@@ -653,8 +653,8 @@
           "assetId": "VISUAL-QA--0004",
           "anomalyType": "Pressure loss",
           "severity": "Critical",
-          "confidence": 97.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Priority Queue — Priority Queue"
+          "confidence": 106.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "anomaly-detection-005",
@@ -662,8 +662,8 @@
           "assetId": "VISUAL-QA--0005",
           "anomalyType": "Bearing vibration",
           "severity": "Low",
-          "confidence": 99.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Operations Review — Operations Review"
+          "confidence": 111.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "anomaly-detection-006",
@@ -671,8 +671,8 @@
           "assetId": "VISUAL-QA--0006",
           "anomalyType": "Thermal drift",
           "severity": "Medium",
-          "confidence": 101.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Customer Request — Customer Request"
+          "confidence": 116.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "anomaly-detection-007",
@@ -680,8 +680,8 @@
           "assetId": "VISUAL-QA--0007",
           "anomalyType": "Current spike",
           "severity": "High",
-          "confidence": 103.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Compliance Check — Compliance Check"
+          "confidence": 121.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "anomaly-detection-008",
@@ -689,8 +689,8 @@
           "assetId": "VISUAL-QA--0008",
           "anomalyType": "Pressure loss",
           "severity": "Critical",
-          "confidence": 105.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Service Window — Service Window"
+          "confidence": 126.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Service Window — Service Window — Service Window — Service Window — Service Window"
         },
         {
           "id": "anomaly-detection-009",
@@ -698,8 +698,8 @@
           "assetId": "VISUAL-QA--0009",
           "anomalyType": "Bearing vibration",
           "severity": "Low",
-          "confidence": 107.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Quality Sample — Quality Sample"
+          "confidence": 131.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "anomaly-detection-010",
@@ -707,8 +707,8 @@
           "assetId": "VISUAL-QA--0010",
           "anomalyType": "Thermal drift",
           "severity": "Medium",
-          "confidence": 109.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Management Review — Management Review"
+          "confidence": 136.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Management Review — Management Review — Management Review — Management Review — Management Review"
         },
         {
           "id": "anomaly-detection-011",
@@ -716,8 +716,8 @@
           "assetId": "VISUAL-QA--0011",
           "anomalyType": "Current spike",
           "severity": "High",
-          "confidence": 111.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Exception Follow-up — Exception Follow-up"
+          "confidence": 141.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "anomaly-detection-012",
@@ -725,8 +725,8 @@
           "assetId": "VISUAL-QA--0012",
           "anomalyType": "Pressure loss",
           "severity": "Critical",
-          "confidence": 113.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Evidence Package — Evidence Package"
+          "confidence": 146.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "anomaly-detection-013",
@@ -734,8 +734,8 @@
           "assetId": "VISUAL-QA--0013",
           "anomalyType": "Bearing vibration",
           "severity": "Low",
-          "confidence": 115.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Planning Cycle — Planning Cycle"
+          "confidence": 151.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "anomaly-detection-014",
@@ -743,8 +743,8 @@
           "assetId": "VISUAL-QA--0014",
           "anomalyType": "Thermal drift",
           "severity": "Medium",
-          "confidence": 117.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Performance Review — Performance Review"
+          "confidence": 156.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "anomaly-detection-015",
@@ -752,8 +752,8 @@
           "assetId": "VISUAL-QA--0015",
           "anomalyType": "Current spike",
           "severity": "High",
-          "confidence": 119.0,
-          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Final Verification — Final Verification"
+          "confidence": 161.0,
+          "evidence": "RMS vibration exceeded the local baseline for 18 minutes. — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -841,135 +841,135 @@
           "id": "predictive-maintenance-scheduling-001",
           "state": "proposed",
           "assetId": "VISUAL-QA--0001",
-          "failureMode": "Drive-end bearing wear — North Region — North Region",
+          "failureMode": "Drive-end bearing wear — North Region — North Region — North Region — North Region — North Region",
           "recommendedDate": "2026-07-18",
-          "productionConstraint": "Avoid weekday first shift — North Region — North Region",
+          "productionConstraint": "Avoid weekday first shift — North Region — North Region — North Region — North Region — North Region",
           "riskIfDeferred": "Low"
         },
         {
           "id": "predictive-maintenance-scheduling-002",
           "state": "proposed",
           "assetId": "VISUAL-QA--0002",
-          "failureMode": "Drive-end bearing wear — Enterprise Account — Enterprise Account",
-          "recommendedDate": "2026-07-20",
-          "productionConstraint": "Avoid weekday first shift — Enterprise Account — Enterprise Account",
+          "failureMode": "Drive-end bearing wear — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "recommendedDate": "2026-07-23",
+          "productionConstraint": "Avoid weekday first shift — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "riskIfDeferred": "Medium"
         },
         {
           "id": "predictive-maintenance-scheduling-003",
           "state": "proposed",
           "assetId": "VISUAL-QA--0003",
-          "failureMode": "Drive-end bearing wear — Quarterly Cycle — Quarterly Cycle",
-          "recommendedDate": "2026-07-22",
-          "productionConstraint": "Avoid weekday first shift — Quarterly Cycle — Quarterly Cycle",
+          "failureMode": "Drive-end bearing wear — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
+          "recommendedDate": "2026-07-28",
+          "productionConstraint": "Avoid weekday first shift — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "riskIfDeferred": "High"
         },
         {
           "id": "predictive-maintenance-scheduling-004",
           "state": "proposed",
           "assetId": "VISUAL-QA--0004",
-          "failureMode": "Drive-end bearing wear — Priority Queue — Priority Queue",
-          "recommendedDate": "2026-07-24",
-          "productionConstraint": "Avoid weekday first shift — Priority Queue — Priority Queue",
+          "failureMode": "Drive-end bearing wear — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "recommendedDate": "2026-08-02",
+          "productionConstraint": "Avoid weekday first shift — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "riskIfDeferred": "Critical"
         },
         {
           "id": "predictive-maintenance-scheduling-005",
           "state": "proposed",
           "assetId": "VISUAL-QA--0005",
-          "failureMode": "Drive-end bearing wear — Operations Review — Operations Review",
-          "recommendedDate": "2026-07-26",
-          "productionConstraint": "Avoid weekday first shift — Operations Review — Operations Review",
+          "failureMode": "Drive-end bearing wear — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
+          "recommendedDate": "2026-08-07",
+          "productionConstraint": "Avoid weekday first shift — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "riskIfDeferred": "Low"
         },
         {
           "id": "predictive-maintenance-scheduling-006",
           "state": "proposed",
           "assetId": "VISUAL-QA--0006",
-          "failureMode": "Drive-end bearing wear — Customer Request — Customer Request",
-          "recommendedDate": "2026-07-28",
-          "productionConstraint": "Avoid weekday first shift — Customer Request — Customer Request",
+          "failureMode": "Drive-end bearing wear — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "recommendedDate": "2026-08-12",
+          "productionConstraint": "Avoid weekday first shift — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "riskIfDeferred": "Medium"
         },
         {
           "id": "predictive-maintenance-scheduling-007",
           "state": "proposed",
           "assetId": "VISUAL-QA--0007",
-          "failureMode": "Drive-end bearing wear — Compliance Check — Compliance Check",
-          "recommendedDate": "2026-07-30",
-          "productionConstraint": "Avoid weekday first shift — Compliance Check — Compliance Check",
+          "failureMode": "Drive-end bearing wear — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "recommendedDate": "2026-08-17",
+          "productionConstraint": "Avoid weekday first shift — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "riskIfDeferred": "High"
         },
         {
           "id": "predictive-maintenance-scheduling-008",
           "state": "proposed",
           "assetId": "VISUAL-QA--0008",
-          "failureMode": "Drive-end bearing wear — Service Window — Service Window",
-          "recommendedDate": "2026-08-01",
-          "productionConstraint": "Avoid weekday first shift — Service Window — Service Window",
+          "failureMode": "Drive-end bearing wear — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "recommendedDate": "2026-08-22",
+          "productionConstraint": "Avoid weekday first shift — Service Window — Service Window — Service Window — Service Window — Service Window",
           "riskIfDeferred": "Critical"
         },
         {
           "id": "predictive-maintenance-scheduling-009",
           "state": "proposed",
           "assetId": "VISUAL-QA--0009",
-          "failureMode": "Drive-end bearing wear — Quality Sample — Quality Sample",
-          "recommendedDate": "2026-08-03",
-          "productionConstraint": "Avoid weekday first shift — Quality Sample — Quality Sample",
+          "failureMode": "Drive-end bearing wear — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "recommendedDate": "2026-08-27",
+          "productionConstraint": "Avoid weekday first shift — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "riskIfDeferred": "Low"
         },
         {
           "id": "predictive-maintenance-scheduling-010",
           "state": "proposed",
           "assetId": "VISUAL-QA--0010",
-          "failureMode": "Drive-end bearing wear — Management Review — Management Review",
-          "recommendedDate": "2026-08-05",
-          "productionConstraint": "Avoid weekday first shift — Management Review — Management Review",
+          "failureMode": "Drive-end bearing wear — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "recommendedDate": "2026-09-01",
+          "productionConstraint": "Avoid weekday first shift — Management Review — Management Review — Management Review — Management Review — Management Review",
           "riskIfDeferred": "Medium"
         },
         {
           "id": "predictive-maintenance-scheduling-011",
           "state": "proposed",
           "assetId": "VISUAL-QA--0011",
-          "failureMode": "Drive-end bearing wear — Exception Follow-up — Exception Follow-up",
-          "recommendedDate": "2026-08-07",
-          "productionConstraint": "Avoid weekday first shift — Exception Follow-up — Exception Follow-up",
+          "failureMode": "Drive-end bearing wear — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "recommendedDate": "2026-09-06",
+          "productionConstraint": "Avoid weekday first shift — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "riskIfDeferred": "High"
         },
         {
           "id": "predictive-maintenance-scheduling-012",
           "state": "proposed",
           "assetId": "VISUAL-QA--0012",
-          "failureMode": "Drive-end bearing wear — Evidence Package — Evidence Package",
-          "recommendedDate": "2026-08-09",
-          "productionConstraint": "Avoid weekday first shift — Evidence Package — Evidence Package",
+          "failureMode": "Drive-end bearing wear — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "recommendedDate": "2026-09-11",
+          "productionConstraint": "Avoid weekday first shift — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "riskIfDeferred": "Critical"
         },
         {
           "id": "predictive-maintenance-scheduling-013",
           "state": "proposed",
           "assetId": "VISUAL-QA--0013",
-          "failureMode": "Drive-end bearing wear — Planning Cycle — Planning Cycle",
-          "recommendedDate": "2026-08-11",
-          "productionConstraint": "Avoid weekday first shift — Planning Cycle — Planning Cycle",
+          "failureMode": "Drive-end bearing wear — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "recommendedDate": "2026-09-16",
+          "productionConstraint": "Avoid weekday first shift — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "riskIfDeferred": "Low"
         },
         {
           "id": "predictive-maintenance-scheduling-014",
           "state": "proposed",
           "assetId": "VISUAL-QA--0014",
-          "failureMode": "Drive-end bearing wear — Performance Review — Performance Review",
-          "recommendedDate": "2026-08-13",
-          "productionConstraint": "Avoid weekday first shift — Performance Review — Performance Review",
+          "failureMode": "Drive-end bearing wear — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "recommendedDate": "2026-09-21",
+          "productionConstraint": "Avoid weekday first shift — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "riskIfDeferred": "Medium"
         },
         {
           "id": "predictive-maintenance-scheduling-015",
           "state": "proposed",
           "assetId": "VISUAL-QA--0015",
-          "failureMode": "Drive-end bearing wear — Final Verification — Final Verification",
-          "recommendedDate": "2026-08-15",
-          "productionConstraint": "Avoid weekday first shift — Final Verification — Final Verification",
+          "failureMode": "Drive-end bearing wear — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "recommendedDate": "2026-09-26",
+          "productionConstraint": "Avoid weekday first shift — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "riskIfDeferred": "High"
         }
       ]
@@ -1070,7 +1070,7 @@
           "assetId": "VISUAL-QA--0001",
           "workType": "Inspection",
           "priority": "Routine",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — North Region — North Region",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — North Region — North Region — North Region — North Region — North Region",
           "externalStatus": "Not configured"
         },
         {
@@ -1079,7 +1079,7 @@
           "assetId": "VISUAL-QA--0002",
           "workType": "Preventive",
           "priority": "Priority",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Enterprise Account — Enterprise Account",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "externalStatus": "Needs credentials"
         },
         {
@@ -1088,7 +1088,7 @@
           "assetId": "VISUAL-QA--0003",
           "workType": "Corrective",
           "priority": "Urgent",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Quarterly Cycle — Quarterly Cycle",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "externalStatus": "Test ready"
         },
         {
@@ -1097,7 +1097,7 @@
           "assetId": "VISUAL-QA--0004",
           "workType": "Inspection",
           "priority": "Routine",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Priority Queue — Priority Queue",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "externalStatus": "Blocked"
         },
         {
@@ -1106,7 +1106,7 @@
           "assetId": "VISUAL-QA--0005",
           "workType": "Preventive",
           "priority": "Priority",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Operations Review — Operations Review",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "externalStatus": "Not configured"
         },
         {
@@ -1115,7 +1115,7 @@
           "assetId": "VISUAL-QA--0006",
           "workType": "Corrective",
           "priority": "Urgent",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Customer Request — Customer Request",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "externalStatus": "Needs credentials"
         },
         {
@@ -1124,7 +1124,7 @@
           "assetId": "VISUAL-QA--0007",
           "workType": "Inspection",
           "priority": "Routine",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Compliance Check — Compliance Check",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "externalStatus": "Test ready"
         },
         {
@@ -1133,7 +1133,7 @@
           "assetId": "VISUAL-QA--0008",
           "workType": "Preventive",
           "priority": "Priority",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Service Window — Service Window",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Service Window — Service Window — Service Window — Service Window — Service Window",
           "externalStatus": "Blocked"
         },
         {
@@ -1142,7 +1142,7 @@
           "assetId": "VISUAL-QA--0009",
           "workType": "Corrective",
           "priority": "Urgent",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Quality Sample — Quality Sample",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "externalStatus": "Not configured"
         },
         {
@@ -1151,7 +1151,7 @@
           "assetId": "VISUAL-QA--0010",
           "workType": "Inspection",
           "priority": "Routine",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Management Review — Management Review",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Management Review — Management Review — Management Review — Management Review — Management Review",
           "externalStatus": "Needs credentials"
         },
         {
@@ -1160,7 +1160,7 @@
           "assetId": "VISUAL-QA--0011",
           "workType": "Preventive",
           "priority": "Priority",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Exception Follow-up — Exception Follow-up",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "externalStatus": "Test ready"
         },
         {
@@ -1169,7 +1169,7 @@
           "assetId": "VISUAL-QA--0012",
           "workType": "Corrective",
           "priority": "Urgent",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Evidence Package — Evidence Package",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "externalStatus": "Blocked"
         },
         {
@@ -1178,7 +1178,7 @@
           "assetId": "VISUAL-QA--0013",
           "workType": "Inspection",
           "priority": "Routine",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Planning Cycle — Planning Cycle",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "externalStatus": "Not configured"
         },
         {
@@ -1187,7 +1187,7 @@
           "assetId": "VISUAL-QA--0014",
           "workType": "Preventive",
           "priority": "Priority",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Performance Review — Performance Review",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "externalStatus": "Needs credentials"
         },
         {
@@ -1196,7 +1196,7 @@
           "assetId": "VISUAL-QA--0015",
           "workType": "Corrective",
           "priority": "Urgent",
-          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Final Verification — Final Verification",
+          "checklist": "Lockout; inspect bearing; replace if out of tolerance; verify vibration. — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "externalStatus": "Test ready"
         }
       ]
@@ -1294,126 +1294,126 @@
           "id": "parts-inventory-forecasting-002",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0002",
-          "forecastDemand": 8.0,
-          "onHand": 4.0,
-          "leadTimeDays": 16.0,
+          "forecastDemand": 11.0,
+          "onHand": 7.0,
+          "leadTimeDays": 19.0,
           "supplierStatus": "Needs credentials"
         },
         {
           "id": "parts-inventory-forecasting-003",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0003",
-          "forecastDemand": 10.0,
-          "onHand": 6.0,
-          "leadTimeDays": 18.0,
+          "forecastDemand": 16.0,
+          "onHand": 12.0,
+          "leadTimeDays": 24.0,
           "supplierStatus": "Test ready"
         },
         {
           "id": "parts-inventory-forecasting-004",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0004",
-          "forecastDemand": 12.0,
-          "onHand": 8.0,
-          "leadTimeDays": 20.0,
+          "forecastDemand": 21.0,
+          "onHand": 17.0,
+          "leadTimeDays": 29.0,
           "supplierStatus": "Blocked"
         },
         {
           "id": "parts-inventory-forecasting-005",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0005",
-          "forecastDemand": 14.0,
-          "onHand": 10.0,
-          "leadTimeDays": 22.0,
+          "forecastDemand": 26.0,
+          "onHand": 22.0,
+          "leadTimeDays": 34.0,
           "supplierStatus": "Not configured"
         },
         {
           "id": "parts-inventory-forecasting-006",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0006",
-          "forecastDemand": 16.0,
-          "onHand": 12.0,
-          "leadTimeDays": 24.0,
+          "forecastDemand": 31.0,
+          "onHand": 27.0,
+          "leadTimeDays": 39.0,
           "supplierStatus": "Needs credentials"
         },
         {
           "id": "parts-inventory-forecasting-007",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0007",
-          "forecastDemand": 18.0,
-          "onHand": 14.0,
-          "leadTimeDays": 26.0,
+          "forecastDemand": 36.0,
+          "onHand": 32.0,
+          "leadTimeDays": 44.0,
           "supplierStatus": "Test ready"
         },
         {
           "id": "parts-inventory-forecasting-008",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0008",
-          "forecastDemand": 20.0,
-          "onHand": 16.0,
-          "leadTimeDays": 28.0,
+          "forecastDemand": 41.0,
+          "onHand": 37.0,
+          "leadTimeDays": 49.0,
           "supplierStatus": "Blocked"
         },
         {
           "id": "parts-inventory-forecasting-009",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0009",
-          "forecastDemand": 22.0,
-          "onHand": 18.0,
-          "leadTimeDays": 30.0,
+          "forecastDemand": 46.0,
+          "onHand": 42.0,
+          "leadTimeDays": 54.0,
           "supplierStatus": "Not configured"
         },
         {
           "id": "parts-inventory-forecasting-010",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0010",
-          "forecastDemand": 24.0,
-          "onHand": 20.0,
-          "leadTimeDays": 32.0,
+          "forecastDemand": 51.0,
+          "onHand": 47.0,
+          "leadTimeDays": 59.0,
           "supplierStatus": "Needs credentials"
         },
         {
           "id": "parts-inventory-forecasting-011",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0011",
-          "forecastDemand": 26.0,
-          "onHand": 22.0,
-          "leadTimeDays": 34.0,
+          "forecastDemand": 56.0,
+          "onHand": 52.0,
+          "leadTimeDays": 64.0,
           "supplierStatus": "Test ready"
         },
         {
           "id": "parts-inventory-forecasting-012",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0012",
-          "forecastDemand": 28.0,
-          "onHand": 24.0,
-          "leadTimeDays": 36.0,
+          "forecastDemand": 61.0,
+          "onHand": 57.0,
+          "leadTimeDays": 69.0,
           "supplierStatus": "Blocked"
         },
         {
           "id": "parts-inventory-forecasting-013",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0013",
-          "forecastDemand": 30.0,
-          "onHand": 26.0,
-          "leadTimeDays": 38.0,
+          "forecastDemand": 66.0,
+          "onHand": 62.0,
+          "leadTimeDays": 74.0,
           "supplierStatus": "Not configured"
         },
         {
           "id": "parts-inventory-forecasting-014",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0014",
-          "forecastDemand": 32.0,
-          "onHand": 28.0,
-          "leadTimeDays": 40.0,
+          "forecastDemand": 71.0,
+          "onHand": 67.0,
+          "leadTimeDays": 79.0,
           "supplierStatus": "Needs credentials"
         },
         {
           "id": "parts-inventory-forecasting-015",
           "state": "forecasted",
           "partNumber": "VISUAL-QA--0015",
-          "forecastDemand": 34.0,
-          "onHand": 30.0,
-          "leadTimeDays": 42.0,
+          "forecastDemand": 76.0,
+          "onHand": 72.0,
+          "leadTimeDays": 84.0,
           "supplierStatus": "Test ready"
         }
       ]
@@ -1495,8 +1495,8 @@
         {
           "id": "downtime-cost-dashboard-001",
           "state": "calculating",
-          "site": "Detroit Plant A — North Region — North Region",
-          "period": "2026-Q3 — North Region — North Region",
+          "site": "Detroit Plant A — North Region — North Region — North Region — North Region — North Region",
+          "period": "2026-Q3 — North Region — North Region — North Region — North Region — North Region",
           "downtimeHours": 11.5,
           "estimatedCost": 28750.0,
           "avoidedCost": 42000.0
@@ -1504,128 +1504,128 @@
         {
           "id": "downtime-cost-dashboard-002",
           "state": "calculating",
-          "site": "Detroit Plant A — Enterprise Account — Enterprise Account",
-          "period": "2026-Q3 — Enterprise Account — Enterprise Account",
-          "downtimeHours": 13.5,
-          "estimatedCost": 28752.0,
-          "avoidedCost": 42002.0
+          "site": "Detroit Plant A — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "period": "2026-Q3 — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "downtimeHours": 16.5,
+          "estimatedCost": 28755.0,
+          "avoidedCost": 42005.0
         },
         {
           "id": "downtime-cost-dashboard-003",
           "state": "calculating",
-          "site": "Detroit Plant A — Quarterly Cycle — Quarterly Cycle",
-          "period": "2026-Q3 — Quarterly Cycle — Quarterly Cycle",
-          "downtimeHours": 15.5,
-          "estimatedCost": 28754.0,
-          "avoidedCost": 42004.0
-        },
-        {
-          "id": "downtime-cost-dashboard-004",
-          "state": "calculating",
-          "site": "Detroit Plant A — Priority Queue — Priority Queue",
-          "period": "2026-Q3 — Priority Queue — Priority Queue",
-          "downtimeHours": 17.5,
-          "estimatedCost": 28756.0,
-          "avoidedCost": 42006.0
-        },
-        {
-          "id": "downtime-cost-dashboard-005",
-          "state": "calculating",
-          "site": "Detroit Plant A — Operations Review — Operations Review",
-          "period": "2026-Q3 — Operations Review — Operations Review",
-          "downtimeHours": 19.5,
-          "estimatedCost": 28758.0,
-          "avoidedCost": 42008.0
-        },
-        {
-          "id": "downtime-cost-dashboard-006",
-          "state": "calculating",
-          "site": "Detroit Plant A — Customer Request — Customer Request",
-          "period": "2026-Q3 — Customer Request — Customer Request",
+          "site": "Detroit Plant A — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
+          "period": "2026-Q3 — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "downtimeHours": 21.5,
           "estimatedCost": 28760.0,
           "avoidedCost": 42010.0
         },
         {
-          "id": "downtime-cost-dashboard-007",
+          "id": "downtime-cost-dashboard-004",
           "state": "calculating",
-          "site": "Detroit Plant A — Compliance Check — Compliance Check",
-          "period": "2026-Q3 — Compliance Check — Compliance Check",
-          "downtimeHours": 23.5,
-          "estimatedCost": 28762.0,
-          "avoidedCost": 42012.0
+          "site": "Detroit Plant A — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "period": "2026-Q3 — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "downtimeHours": 26.5,
+          "estimatedCost": 28765.0,
+          "avoidedCost": 42015.0
         },
         {
-          "id": "downtime-cost-dashboard-008",
+          "id": "downtime-cost-dashboard-005",
           "state": "calculating",
-          "site": "Detroit Plant A — Service Window — Service Window",
-          "period": "2026-Q3 — Service Window — Service Window",
-          "downtimeHours": 25.5,
-          "estimatedCost": 28764.0,
-          "avoidedCost": 42014.0
-        },
-        {
-          "id": "downtime-cost-dashboard-009",
-          "state": "calculating",
-          "site": "Detroit Plant A — Quality Sample — Quality Sample",
-          "period": "2026-Q3 — Quality Sample — Quality Sample",
-          "downtimeHours": 27.5,
-          "estimatedCost": 28766.0,
-          "avoidedCost": 42016.0
-        },
-        {
-          "id": "downtime-cost-dashboard-010",
-          "state": "calculating",
-          "site": "Detroit Plant A — Management Review — Management Review",
-          "period": "2026-Q3 — Management Review — Management Review",
-          "downtimeHours": 29.5,
-          "estimatedCost": 28768.0,
-          "avoidedCost": 42018.0
-        },
-        {
-          "id": "downtime-cost-dashboard-011",
-          "state": "calculating",
-          "site": "Detroit Plant A — Exception Follow-up — Exception Follow-up",
-          "period": "2026-Q3 — Exception Follow-up — Exception Follow-up",
+          "site": "Detroit Plant A — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
+          "period": "2026-Q3 — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "downtimeHours": 31.5,
           "estimatedCost": 28770.0,
           "avoidedCost": 42020.0
         },
         {
+          "id": "downtime-cost-dashboard-006",
+          "state": "calculating",
+          "site": "Detroit Plant A — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "period": "2026-Q3 — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "downtimeHours": 36.5,
+          "estimatedCost": 28775.0,
+          "avoidedCost": 42025.0
+        },
+        {
+          "id": "downtime-cost-dashboard-007",
+          "state": "calculating",
+          "site": "Detroit Plant A — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "period": "2026-Q3 — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "downtimeHours": 41.5,
+          "estimatedCost": 28780.0,
+          "avoidedCost": 42030.0
+        },
+        {
+          "id": "downtime-cost-dashboard-008",
+          "state": "calculating",
+          "site": "Detroit Plant A — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "period": "2026-Q3 — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "downtimeHours": 46.5,
+          "estimatedCost": 28785.0,
+          "avoidedCost": 42035.0
+        },
+        {
+          "id": "downtime-cost-dashboard-009",
+          "state": "calculating",
+          "site": "Detroit Plant A — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "period": "2026-Q3 — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "downtimeHours": 51.5,
+          "estimatedCost": 28790.0,
+          "avoidedCost": 42040.0
+        },
+        {
+          "id": "downtime-cost-dashboard-010",
+          "state": "calculating",
+          "site": "Detroit Plant A — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "period": "2026-Q3 — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "downtimeHours": 56.5,
+          "estimatedCost": 28795.0,
+          "avoidedCost": 42045.0
+        },
+        {
+          "id": "downtime-cost-dashboard-011",
+          "state": "calculating",
+          "site": "Detroit Plant A — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "period": "2026-Q3 — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "downtimeHours": 61.5,
+          "estimatedCost": 28800.0,
+          "avoidedCost": 42050.0
+        },
+        {
           "id": "downtime-cost-dashboard-012",
           "state": "calculating",
-          "site": "Detroit Plant A — Evidence Package — Evidence Package",
-          "period": "2026-Q3 — Evidence Package — Evidence Package",
-          "downtimeHours": 33.5,
-          "estimatedCost": 28772.0,
-          "avoidedCost": 42022.0
+          "site": "Detroit Plant A — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "period": "2026-Q3 — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "downtimeHours": 66.5,
+          "estimatedCost": 28805.0,
+          "avoidedCost": 42055.0
         },
         {
           "id": "downtime-cost-dashboard-013",
           "state": "calculating",
-          "site": "Detroit Plant A — Planning Cycle — Planning Cycle",
-          "period": "2026-Q3 — Planning Cycle — Planning Cycle",
-          "downtimeHours": 35.5,
-          "estimatedCost": 28774.0,
-          "avoidedCost": 42024.0
+          "site": "Detroit Plant A — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "period": "2026-Q3 — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "downtimeHours": 71.5,
+          "estimatedCost": 28810.0,
+          "avoidedCost": 42060.0
         },
         {
           "id": "downtime-cost-dashboard-014",
           "state": "calculating",
-          "site": "Detroit Plant A — Performance Review — Performance Review",
-          "period": "2026-Q3 — Performance Review — Performance Review",
-          "downtimeHours": 37.5,
-          "estimatedCost": 28776.0,
-          "avoidedCost": 42026.0
+          "site": "Detroit Plant A — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "period": "2026-Q3 — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "downtimeHours": 76.5,
+          "estimatedCost": 28815.0,
+          "avoidedCost": 42065.0
         },
         {
           "id": "downtime-cost-dashboard-015",
           "state": "calculating",
-          "site": "Detroit Plant A — Final Verification — Final Verification",
-          "period": "2026-Q3 — Final Verification — Final Verification",
-          "downtimeHours": 39.5,
-          "estimatedCost": 28778.0,
-          "avoidedCost": 42028.0
+          "site": "Detroit Plant A — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "period": "2026-Q3 — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "downtimeHours": 81.5,
+          "estimatedCost": 28820.0,
+          "avoidedCost": 42070.0
         }
       ]
     },
@@ -1712,135 +1712,135 @@
           "id": "technician-mobile-checklist-001",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0001",
-          "technician": "Demo Technician — North Region — North Region",
+          "technician": "Demo Technician — North Region — North Region — North Region — North Region — North Region",
           "dueDate": "2026-07-18",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — North Region — North Region",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — North Region — North Region — North Region — North Region — North Region",
           "uploadStatus": "No evidence"
         },
         {
           "id": "technician-mobile-checklist-002",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0002",
-          "technician": "Demo Technician — Enterprise Account — Enterprise Account",
-          "dueDate": "2026-07-20",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Enterprise Account — Enterprise Account",
+          "technician": "Demo Technician — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
+          "dueDate": "2026-07-23",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "uploadStatus": "Local fixture"
         },
         {
           "id": "technician-mobile-checklist-003",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0003",
-          "technician": "Demo Technician — Quarterly Cycle — Quarterly Cycle",
-          "dueDate": "2026-07-22",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Quarterly Cycle — Quarterly Cycle",
+          "technician": "Demo Technician — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
+          "dueDate": "2026-07-28",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "uploadStatus": "Ready for review"
         },
         {
           "id": "technician-mobile-checklist-004",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0004",
-          "technician": "Demo Technician — Priority Queue — Priority Queue",
-          "dueDate": "2026-07-24",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Priority Queue — Priority Queue",
+          "technician": "Demo Technician — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
+          "dueDate": "2026-08-02",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "uploadStatus": "No evidence"
         },
         {
           "id": "technician-mobile-checklist-005",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0005",
-          "technician": "Demo Technician — Operations Review — Operations Review",
-          "dueDate": "2026-07-26",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Operations Review — Operations Review",
+          "technician": "Demo Technician — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
+          "dueDate": "2026-08-07",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "uploadStatus": "Local fixture"
         },
         {
           "id": "technician-mobile-checklist-006",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0006",
-          "technician": "Demo Technician — Customer Request — Customer Request",
-          "dueDate": "2026-07-28",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Customer Request — Customer Request",
+          "technician": "Demo Technician — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
+          "dueDate": "2026-08-12",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "uploadStatus": "Ready for review"
         },
         {
           "id": "technician-mobile-checklist-007",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0007",
-          "technician": "Demo Technician — Compliance Check — Compliance Check",
-          "dueDate": "2026-07-30",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Compliance Check — Compliance Check",
+          "technician": "Demo Technician — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
+          "dueDate": "2026-08-17",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "uploadStatus": "No evidence"
         },
         {
           "id": "technician-mobile-checklist-008",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0008",
-          "technician": "Demo Technician — Service Window — Service Window",
-          "dueDate": "2026-08-01",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Service Window — Service Window",
+          "technician": "Demo Technician — Service Window — Service Window — Service Window — Service Window — Service Window",
+          "dueDate": "2026-08-22",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Service Window — Service Window — Service Window — Service Window — Service Window",
           "uploadStatus": "Local fixture"
         },
         {
           "id": "technician-mobile-checklist-009",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0009",
-          "technician": "Demo Technician — Quality Sample — Quality Sample",
-          "dueDate": "2026-08-03",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Quality Sample — Quality Sample",
+          "technician": "Demo Technician — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
+          "dueDate": "2026-08-27",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "uploadStatus": "Ready for review"
         },
         {
           "id": "technician-mobile-checklist-010",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0010",
-          "technician": "Demo Technician — Management Review — Management Review",
-          "dueDate": "2026-08-05",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Management Review — Management Review",
+          "technician": "Demo Technician — Management Review — Management Review — Management Review — Management Review — Management Review",
+          "dueDate": "2026-09-01",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Management Review — Management Review — Management Review — Management Review — Management Review",
           "uploadStatus": "No evidence"
         },
         {
           "id": "technician-mobile-checklist-011",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0011",
-          "technician": "Demo Technician — Exception Follow-up — Exception Follow-up",
-          "dueDate": "2026-08-07",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Exception Follow-up — Exception Follow-up",
+          "technician": "Demo Technician — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
+          "dueDate": "2026-09-06",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "uploadStatus": "Local fixture"
         },
         {
           "id": "technician-mobile-checklist-012",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0012",
-          "technician": "Demo Technician — Evidence Package — Evidence Package",
-          "dueDate": "2026-08-09",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Evidence Package — Evidence Package",
+          "technician": "Demo Technician — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
+          "dueDate": "2026-09-11",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "uploadStatus": "Ready for review"
         },
         {
           "id": "technician-mobile-checklist-013",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0013",
-          "technician": "Demo Technician — Planning Cycle — Planning Cycle",
-          "dueDate": "2026-08-11",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Planning Cycle — Planning Cycle",
+          "technician": "Demo Technician — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
+          "dueDate": "2026-09-16",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "uploadStatus": "No evidence"
         },
         {
           "id": "technician-mobile-checklist-014",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0014",
-          "technician": "Demo Technician — Performance Review — Performance Review",
-          "dueDate": "2026-08-13",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Performance Review — Performance Review",
+          "technician": "Demo Technician — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
+          "dueDate": "2026-09-21",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "uploadStatus": "Local fixture"
         },
         {
           "id": "technician-mobile-checklist-015",
           "state": "assigned",
           "workOrderId": "VISUAL-QA--0015",
-          "technician": "Demo Technician — Final Verification — Final Verification",
-          "dueDate": "2026-08-15",
-          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Final Verification — Final Verification",
+          "technician": "Demo Technician — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
+          "dueDate": "2026-09-26",
+          "safetySteps": "Apply LOTO and verify zero energy before inspection. — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "uploadStatus": "Ready for review"
         }
       ]

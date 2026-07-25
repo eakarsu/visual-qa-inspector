@@ -110,10 +110,12 @@
     "canonicalKey": "ai cost forecast",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
-      "/:id/ai-cost-forecast"
+      "/:id/ai-cost-forecast",
+      "/cost-forecast"
     ],
     "sourceProjects": [
       "AIPredictiveMaintenance"
@@ -122,6 +124,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "frontend/src/pages/CostForecast.js:1",
+        "route": "/cost-forecast",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
@@ -254,12 +263,14 @@
     "canonicalKey": "alert fatigue reduce",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/AlertFatigueReduce",
-      "/alert-fatigue-reduce"
+      "/alert-fatigue-reduce",
+      "/alert-fatigue-reduce?tool=alert-fatigue-reduce"
     ],
     "sourceProjects": [
       "AIPredictiveMaintenance"
@@ -268,6 +279,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "frontend/src/pages/AlertFatigueReduce.js:59",
+        "route": "/alert-fatigue-reduce?tool=alert-fatigue-reduce",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
@@ -376,44 +394,91 @@
     "canonicalKey": "analyze",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
       "/:id/analyze",
-      "/ai/analyze",
       "/analyze",
-      "/api/supply-chain/:id/analyze"
+      "/api/supply-chain/:id/analyze",
+      "/defect-classifier/:id",
+      "/inspections/:id?tool=analyze",
+      "/packaging-optimizer/:id",
+      "/quality-inspector/:id",
+      "/report-generator/:id",
+      "/root-cause/:id",
+      "/severity-scorer/:id",
+      "/trend-tracker/:id"
     ],
     "sourceProjects": [
-      "AI3DPrintingOptimizer",
       "AIManufacturingOps",
-      "AISemiconductorFabYieldOptimizer",
       "AIVisualQAInspector"
     ],
     "consolidatedFromApps": [
-      "manufacturing-industrial/billof-materials-optimizer",
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AI3DPrintingOptimizer",
-        "path": "backend/routes/qualityScores.js:113",
-        "route": "/ai/analyze",
-        "originApp": "manufacturing-industrial/billof-materials-optimizer"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AISemiconductorFabYieldOptimizer",
-        "path": "backend/routes/rootCauseAnalysis.js:59",
-        "route": "/analyze",
-        "originApp": "manufacturing-industrial/billof-materials-optimizer"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIManufacturingOps",
         "path": "backend/src/index.js:1219",
         "route": "/api/supply-chain/:id/analyze",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/AIReportGenerator/AIReportGeneratorDetail.jsx:1",
+        "route": "/report-generator/:id",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/DefectClassifier/DefectClassifierDetail.jsx:1",
+        "route": "/defect-classifier/:id",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/Inspections/InspectionDetail.jsx:1",
+        "route": "/inspections/:id?tool=analyze",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/PackagingOptimizer/PackagingOptimizerDetail.jsx:1",
+        "route": "/packaging-optimizer/:id",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/QualityInspector/QualityInspectorDetail.jsx:1",
+        "route": "/quality-inspector/:id",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/RootCause/RootCauseDetail.jsx:1",
+        "route": "/root-cause/:id",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/SeverityScorer/SeverityScorerDetail.jsx:1",
+        "route": "/severity-scorer/:id",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/TrendTracker/TrendTrackerDetail.jsx:1",
+        "route": "/trend-tracker/:id",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
@@ -531,25 +596,15 @@
       "api"
     ],
     "routes": [
-      "/:id/analyze-image",
       "/analyze-image"
     ],
     "sourceProjects": [
-      "AIAssemblyLineVisualInspector",
-      "AISemiconductorFabYieldOptimizer"
+      "AIAssemblyLineVisualInspector"
     ],
     "consolidatedFromApps": [
-      "manufacturing-industrial/billof-materials-optimizer",
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AISemiconductorFabYieldOptimizer",
-        "path": "backend/routes/waferDefects.js:166",
-        "route": "/:id/analyze-image",
-        "originApp": "manufacturing-industrial/billof-materials-optimizer"
-      },
       {
         "kind": "api",
         "sourceProject": "AIAssemblyLineVisualInspector",
@@ -616,6 +671,7 @@
     "canonicalKey": "anomaly detection",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "navigation",
       "page"
@@ -631,6 +687,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "frontend/src/pages/AnomalyDetection.js:1",
+        "route": "/anomaly-detection",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
@@ -4444,11 +4507,13 @@
     "canonicalKey": "correlation defect parameter",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/defect-parameter-correlation"
+      "/defect-parameter-correlation",
+      "/defect-parameter-correlation?tool=defect-parameter-correlation"
     ],
     "sourceProjects": [
       "AIVisualQAInspector"
@@ -4457,6 +4522,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/DefectParameterCorrelation/DefectParameterCorrelationPage.jsx:69",
+        "route": "/defect-parameter-correlation?tool=defect-parameter-correlation",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIVisualQAInspector",
@@ -4511,6 +4583,7 @@
     "canonicalKey": "analytic defect trend",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -4523,6 +4596,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/DefectTrendAnalytics/DefectTrendAnalyticsDashboard.jsx:1",
+        "route": "/defect-trend-analytics",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
@@ -5990,6 +6070,32 @@
     ]
   },
   {
+    "name": "Failure Root Cause Analysis",
+    "canonicalKey": "analysis cause failure root",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/failure-root-cause"
+    ],
+    "sourceProjects": [
+      "AIPredictiveMaintenance"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "frontend/src/pages/FailureRootCause.js:1",
+        "route": "/failure-root-cause",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
     "name": "Failure Timeline",
     "canonicalKey": "failure timeline",
     "aliases": [],
@@ -7392,6 +7498,42 @@
     ]
   },
   {
+    "name": "Generate",
+    "canonicalKey": "generate",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/generate",
+      "/inspections/:id?tool=generate"
+    ],
+    "sourceProjects": [
+      "AIAssemblyLineVisualInspector",
+      "AIVisualQAInspector"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAssemblyLineVisualInspector",
+        "path": "backend/src/routes/reports.js:277",
+        "route": "/generate",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/Inspections/InspectionDetail.jsx:1",
+        "route": "/inspections/:id?tool=generate",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
     "name": "Generate Board Package",
     "canonicalKey": "board generate package",
     "aliases": [],
@@ -8709,11 +8851,13 @@
     "canonicalKey": "improvement recommendation",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/improvement-recommendations"
+      "/improvement-recommendations",
+      "/improvement-recommendations?tool=improvement-recommendations"
     ],
     "sourceProjects": [
       "AIVisualQAInspector"
@@ -8722,6 +8866,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/ImprovementRecommendations/ImprovementRecommendationsPage.jsx:62",
+        "route": "/improvement-recommendations?tool=improvement-recommendations",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIVisualQAInspector",
@@ -9145,6 +9296,32 @@
     ]
   },
   {
+    "name": "Inventory Stockout Prediction",
+    "canonicalKey": "inventory prediction stockout",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/inventory-stockout-predict"
+    ],
+    "sourceProjects": [
+      "AIManufacturingOps"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIManufacturingOps",
+        "path": "frontend/src/components/AICenter.js:37",
+        "route": "/ai/inventory-stockout-predict",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
     "name": "Io",
     "canonicalKey": "io",
     "aliases": [],
@@ -9513,6 +9690,7 @@
     "canonicalKey": "maintenance recommendation",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
@@ -9527,6 +9705,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "frontend/src/pages/MaintenanceRecommendation.js:1",
+        "route": "/maintenance-recommendation",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
@@ -9611,11 +9796,13 @@
     "canonicalKey": "calculator maintenance roi",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "navigation"
     ],
     "routes": [
-      "/maintenance-roi-calculator"
+      "/maintenance-roi-calculator",
+      "/maintenance-roi?tool=maintenance-roi-calculator"
     ],
     "sourceProjects": [
       "AIPredictiveMaintenance"
@@ -9624,6 +9811,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "frontend/src/pages/MaintenanceROI.js:60",
+        "route": "/maintenance-roi?tool=maintenance-roi-calculator",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
@@ -10107,13 +10301,15 @@
     "canonicalKey": "analyzer oee",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "navigation",
       "page"
     ],
     "routes": [
       "/OEEAnalyzer",
-      "/oee-analyzer"
+      "/oee-analyzer",
+      "/oee-analyzer?tool=oee-analyzer"
     ],
     "sourceProjects": [
       "AIPredictiveMaintenance"
@@ -10122,6 +10318,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "frontend/src/pages/OEEAnalyzer.js:70",
+        "route": "/oee-analyzer?tool=oee-analyzer",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
@@ -10164,9 +10367,11 @@
     "canonicalKey": "anomaly detection oee",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai/oee-anomaly-detection",
       "/api/ai/oee-anomaly-detection"
     ],
     "sourceProjects": [
@@ -10176,6 +10381,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIManufacturingOps",
+        "path": "frontend/src/components/AICenter.js:22",
+        "route": "/ai/oee-anomaly-detection",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
@@ -10207,6 +10419,40 @@
         "sourceProject": "AIAssemblyLineVisualInspector",
         "path": "backend/src/routes/aiAnalysis.js:556",
         "route": "/operator-scorecard",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
+    "name": "Optimize",
+    "canonicalKey": "optimize",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/api/assembly/:id/optimize",
+      "/api/routes/:id/optimize"
+    ],
+    "sourceProjects": [
+      "AIManufacturingOps"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIManufacturingOps",
+        "path": "backend/src/index.js:1109",
+        "route": "/api/assembly/:id/optimize",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIManufacturingOps",
+        "path": "backend/src/index.js:890",
+        "route": "/api/routes/:id/optimize",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
     ]
@@ -10872,11 +11118,13 @@
     "canonicalKey": "failure predict",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
       "/api/cron/predict-failures",
-      "/predict-failure"
+      "/predict-failure",
+      "/predictive-analytics"
     ],
     "sourceProjects": [
       "AIManufacturingOps",
@@ -10891,6 +11139,13 @@
         "sourceProject": "AIManufacturingOps",
         "path": "backend/src/index.js:1304",
         "route": "/api/cron/predict-failures",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "frontend/src/pages/PredictiveAnalytics.js:1",
+        "route": "/predictive-analytics",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
@@ -11266,13 +11521,15 @@
     "canonicalKey": "ordering part predictive",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "navigation",
       "page"
     ],
     "routes": [
       "/PredictivePartsOrdering",
-      "/predictive-parts-ordering"
+      "/predictive-parts-ordering",
+      "/predictive-parts-ordering?tool=predictive-parts-ordering"
     ],
     "sourceProjects": [
       "AIPredictiveMaintenance"
@@ -11281,6 +11538,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "frontend/src/pages/PredictivePartsOrdering.js:66",
+        "route": "/predictive-parts-ordering?tool=predictive-parts-ordering",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
@@ -11323,12 +11587,14 @@
     "canonicalKey": "predictive quality",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "navigation",
       "page"
     ],
     "routes": [
-      "/predictive-quality"
+      "/predictive-quality",
+      "/predictive-quality?tool=predictive-quality"
     ],
     "sourceProjects": [
       "AIVisualQAInspector"
@@ -11337,6 +11603,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/PredictiveQuality/PredictiveQualityPage.jsx:65",
+        "route": "/predictive-quality?tool=predictive-quality",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIVisualQAInspector",
@@ -11777,9 +12050,11 @@
     "canonicalKey": "defect prediction quality",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai/quality-defect-prediction",
       "/api/ai/quality-defect-prediction"
     ],
     "sourceProjects": [
@@ -11789,6 +12064,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIManufacturingOps",
+        "path": "frontend/src/components/AICenter.js:8",
+        "route": "/ai/quality-defect-prediction",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
@@ -14141,12 +14423,14 @@
     "canonicalKey": "chart control spc",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "navigation",
       "page"
     ],
     "routes": [
-      "/spc-control-chart"
+      "/spc-control-chart",
+      "/spc-control-chart?tool=spc-control-chart"
     ],
     "sourceProjects": [
       "AIVisualQAInspector"
@@ -14155,6 +14439,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/SPCControlChart/SPCControlChartPage.jsx:83",
+        "route": "/spc-control-chart?tool=spc-control-chart",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIVisualQAInspector",
@@ -15393,11 +15684,13 @@
     "canonicalKey": "quality score supplier",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/supplier-quality-score"
+      "/supplier-quality-score",
+      "/supplier-quality-score?tool=supplier-quality-score"
     ],
     "sourceProjects": [
       "AIVisualQAInspector"
@@ -15406,6 +15699,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "frontend/src/components/SupplierQualityScore/SupplierQualityScorePage.jsx:86",
+        "route": "/supplier-quality-score?tool=supplier-quality-score",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIVisualQAInspector",
@@ -16598,10 +16898,12 @@
     "canonicalKey": "if simulation what",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
-      "/what-if-simulation"
+      "/what-if-simulation",
+      "/what-if-simulator?tool=what-if-simulation"
     ],
     "sourceProjects": [
       "AIPredictiveMaintenance"
@@ -16610,6 +16912,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "frontend/src/pages/WhatIfSimulator.js:90",
+        "route": "/what-if-simulator?tool=what-if-simulation",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
@@ -16822,10 +17131,12 @@
     "canonicalKey": "optimize priority workorder",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
-      "/workorder-priority-optimize"
+      "/workorder-priority-optimize",
+      "/workorder-priority?tool=workorder-priority-optimize"
     ],
     "sourceProjects": [
       "AIPredictiveMaintenance"
@@ -16834,6 +17145,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "frontend/src/pages/WorkOrderPriority.js:47",
+        "route": "/workorder-priority?tool=workorder-priority-optimize",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
