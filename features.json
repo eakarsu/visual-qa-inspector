@@ -1,5 +1,64 @@
 [
   {
+    "name": "Acknowledge",
+    "canonicalKey": "acknowledge",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/acknowledge"
+    ],
+    "sourceProjects": [
+      "AISemiconductorFabYieldOptimizer",
+      "AIVisualQAInspector"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/billof-materials-optimizer",
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AISemiconductorFabYieldOptimizer",
+        "path": "backend/routes/spcAlerts.js:62",
+        "route": "/:id/acknowledge",
+        "originApp": "manufacturing-industrial/billof-materials-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "backend/routes/mes-alerts.js:93",
+        "route": "/:id/acknowledge",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
+    "name": "Agentic Maintenance Orchestration",
+    "canonicalKey": "agentic maintenance orchestration",
+    "aliases": [],
+    "kinds": [
+      "navigation"
+    ],
+    "routes": [],
+    "sourceProjects": [
+      "AIPredictiveMaintenance"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "frontend/src/components/Sidebar.js:53",
+        "route": "",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
     "name": "AI Analysis",
     "canonicalKey": "ai analysis",
     "aliases": [],
@@ -19,7 +78,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:145",
+        "path": "frontend/src/App.jsx:144",
         "route": "/ai-analysis",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -167,105 +226,6 @@
     ]
   },
   {
-    "name": "API Docs",
-    "canonicalKey": "api docs",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/api-docs"
-    ],
-    "sourceProjects": [
-      "AIManufacturingOps"
-    ],
-    "consolidatedFromApps": [
-      "manufacturing-industrial/visual-qa-inspector"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIManufacturingOps",
-        "path": "frontend/src/App.js:106",
-        "route": "/api-docs",
-        "originApp": "manufacturing-industrial/visual-qa-inspector"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIManufacturingOps",
-        "path": "frontend/src/App.js:358",
-        "route": "/api-docs",
-        "originApp": "manufacturing-industrial/visual-qa-inspector"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIManufacturingOps",
-        "path": "frontend/src/components/Dashboard.js:123",
-        "route": "/api-docs",
-        "originApp": "manufacturing-industrial/visual-qa-inspector"
-      }
-    ]
-  },
-  {
-    "name": "Acknowledge",
-    "canonicalKey": "acknowledge",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:id/acknowledge"
-    ],
-    "sourceProjects": [
-      "AISemiconductorFabYieldOptimizer",
-      "AIVisualQAInspector"
-    ],
-    "consolidatedFromApps": [
-      "manufacturing-industrial/billof-materials-optimizer",
-      "manufacturing-industrial/visual-qa-inspector"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AISemiconductorFabYieldOptimizer",
-        "path": "backend/routes/spcAlerts.js:62",
-        "route": "/:id/acknowledge",
-        "originApp": "manufacturing-industrial/billof-materials-optimizer"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVisualQAInspector",
-        "path": "backend/routes/mes-alerts.js:93",
-        "route": "/:id/acknowledge",
-        "originApp": "manufacturing-industrial/visual-qa-inspector"
-      }
-    ]
-  },
-  {
-    "name": "Agentic Maintenance Orchestration",
-    "canonicalKey": "agentic maintenance orchestration",
-    "aliases": [],
-    "kinds": [
-      "navigation"
-    ],
-    "routes": [],
-    "sourceProjects": [
-      "AIPredictiveMaintenance"
-    ],
-    "consolidatedFromApps": [
-      "manufacturing-industrial/visual-qa-inspector"
-    ],
-    "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIPredictiveMaintenance",
-        "path": "frontend/src/components/Sidebar.js:53",
-        "route": "",
-        "originApp": "manufacturing-industrial/visual-qa-inspector"
-      }
-    ]
-  },
-  {
     "name": "Alert Fatigue",
     "canonicalKey": "alert fatigue",
     "aliases": [],
@@ -389,7 +349,7 @@
   },
   {
     "name": "Alerts Without Alert",
-    "canonicalKey": "alert alerts without",
+    "canonicalKey": "alert without",
     "aliases": [],
     "kinds": [
       "navigation"
@@ -452,7 +412,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1206",
+        "path": "backend/src/index.js:1219",
         "route": "/api/supply-chain/:id/analyze",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -645,7 +605,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
-        "path": "backend/src/routes/streams.js:31",
+        "path": "backend/src/routes/streams.js:32",
         "route": "/anomalies",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -817,10 +777,51 @@
     ]
   },
   {
+    "name": "API Docs",
+    "canonicalKey": "api docs",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/api-docs"
+    ],
+    "sourceProjects": [
+      "AIManufacturingOps"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIManufacturingOps",
+        "path": "frontend/src/App.js:106",
+        "route": "/api-docs",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIManufacturingOps",
+        "path": "frontend/src/App.js:358",
+        "route": "/api-docs",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIManufacturingOps",
+        "path": "frontend/src/components/Dashboard.js:123",
+        "route": "/api-docs",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
     "name": "App",
     "canonicalKey": "app",
     "aliases": [],
     "kinds": [
+      "api",
       "page"
     ],
     "routes": [
@@ -836,7 +837,9 @@
       "AIBillofMaterialsOptimizer",
       "AIManufacturingOps",
       "AISemiconductorFabYieldOptimizer",
-      "chip_design"
+      "chip_design",
+      "inference-chips-for-agent-workflows",
+      "supply-chain-2-semiconductors"
     ],
     "consolidatedFromApps": [
       "manufacturing-industrial/billof-materials-optimizer",
@@ -870,6 +873,27 @@
         "sourceProject": "chip_design",
         "path": "app/page.tsx",
         "route": "/",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "inference-chips-for-agent-workflows",
+        "path": "backend/server.js:20",
+        "route": "*",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "inference-chips-for-agent-workflows",
+        "path": "frontend/src/App.tsx:17",
+        "route": "*",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "supply-chain-2-semiconductors",
+        "path": "frontend/src/App.tsx:20",
+        "route": "*",
         "originApp": "manufacturing-industrial/chip-design"
       },
       {
@@ -1021,21 +1045,21 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1023",
+        "path": "backend/src/index.js:1036",
         "route": "/api/assembly",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1053",
+        "path": "backend/src/index.js:1066",
         "route": "/api/assembly",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1861",
+        "path": "backend/src/index.js:1874",
         "route": "/api/seed/assembly",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -1051,6 +1075,59 @@
         "sourceProject": "AIManufacturingOps",
         "path": "frontend/src/components/Dashboard.js:86",
         "route": "/assembly",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
+    "name": "Assess",
+    "canonicalKey": "assess",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/assess",
+      "/cases/:id/assess"
+    ],
+    "sourceProjects": [
+      "AIBillofMaterialsOptimizer",
+      "AIManufacturingOps",
+      "AIPredictiveMaintenance",
+      "AIRoboticProcessChoreographer"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/billof-materials-optimizer",
+      "manufacturing-industrial/chip-design",
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIBillofMaterialsOptimizer",
+        "path": "server/routes/supplierPcnImpactMatrix.js:15",
+        "route": "/assess",
+        "originApp": "manufacturing-industrial/billof-materials-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRoboticProcessChoreographer",
+        "path": "backend/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIManufacturingOps",
+        "path": "backend/src/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "backend/src/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
     ]
@@ -1109,14 +1186,12 @@
       "/AuditLog",
       "/AuditLogPage",
       "/api/admin/audit-log",
-      "/audit-log",
-      "audit-log"
+      "/audit-log"
     ],
     "sourceProjects": [
       "AIBillofMaterialsOptimizer",
       "AIManufacturingOps",
-      "inference-chips-for-agent-workflows",
-      "supply-chain-2-semiconductors"
+      "inference-chips-for-agent-workflows"
     ],
     "consolidatedFromApps": [
       "manufacturing-industrial/billof-materials-optimizer",
@@ -1133,21 +1208,7 @@
       },
       {
         "kind": "page",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "frontend/src/App.tsx:70",
-        "route": "audit-log",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "page",
         "sourceProject": "inference-chips-for-agent-workflows",
-        "path": "frontend/src/pages/AuditLogPage.tsx",
-        "route": "/AuditLogPage",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "supply-chain-2-semiconductors",
         "path": "frontend/src/pages/AuditLogPage.tsx",
         "route": "/AuditLogPage",
         "originApp": "manufacturing-industrial/chip-design"
@@ -1513,7 +1574,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:229",
+        "path": "frontend/src/App.jsx:228",
         "route": "/batch-inspection",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -1655,6 +1716,79 @@
     ]
   },
   {
+    "name": "Cases",
+    "canonicalKey": "case",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cases"
+    ],
+    "sourceProjects": [
+      "AIManufacturingOps",
+      "AIPredictiveMaintenance",
+      "AIRoboticProcessChoreographer",
+      "AISemiconductorFabYieldOptimizer"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/billof-materials-optimizer",
+      "manufacturing-industrial/chip-design",
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AISemiconductorFabYieldOptimizer",
+        "path": "backend/routes/fabInvestigations.js:18",
+        "route": "/cases",
+        "originApp": "manufacturing-industrial/billof-materials-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRoboticProcessChoreographer",
+        "path": "backend/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRoboticProcessChoreographer",
+        "path": "backend/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIManufacturingOps",
+        "path": "backend/src/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIManufacturingOps",
+        "path": "backend/src/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "backend/src/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "backend/src/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
     "name": "Cf Agentic Maintenance Orchestration",
     "canonicalKey": "agentic cf maintenance orchestration",
     "aliases": [
@@ -1786,7 +1920,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:291",
+        "path": "frontend/src/App.jsx:290",
         "route": "/cf-computer-vision-defect-detector-running-on-line-cameras",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -1881,7 +2015,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:296",
+        "path": "frontend/src/App.jsx:295",
         "route": "/cf-direct-mes-erp-integration-for-closed-loop-quality-control",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -1932,7 +2066,7 @@
   },
   {
     "name": "Cf Predictive Parts Ordering",
-    "canonicalKey": "cf ordering parts predictive",
+    "canonicalKey": "cf ordering part predictive",
     "aliases": [
       "Cf Predictive Parts Ordering Page"
     ],
@@ -2019,7 +2153,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:292",
+        "path": "frontend/src/App.jsx:291",
         "route": "/cf-predictive-quality-scoring-flagging-at-risk-production-runs",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -2046,7 +2180,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:295",
+        "path": "frontend/src/App.jsx:294",
         "route": "/cf-process-change-recommendation-engine-reducing-defect-rates",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -2061,7 +2195,7 @@
   },
   {
     "name": "Cf Root Cause Correlation Tying Defects To Process",
-    "canonicalKey": "cause cf correlation defects process root to tying",
+    "canonicalKey": "cause cf correlation defect process root to tying",
     "aliases": [],
     "kinds": [
       "page"
@@ -2087,7 +2221,7 @@
   },
   {
     "name": "Cf Root Cause Correlation Tying Defects To Process Parameters",
-    "canonicalKey": "cause cf correlation defects parameter process root to tying",
+    "canonicalKey": "cause cf correlation defect parameter process root to tying",
     "aliases": [],
     "kinds": [
       "page"
@@ -2105,7 +2239,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:293",
+        "path": "frontend/src/App.jsx:292",
         "route": "/cf-root-cause-correlation-tying-defects-to-process-parameters",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -2132,7 +2266,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:294",
+        "path": "frontend/src/App.jsx:293",
         "route": "/cf-supplier-quality-tracking-scoring-supplier-defect-contributions",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -2165,7 +2299,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:312",
+        "path": "backend/src/index.js:325",
         "route": "/api/auth/change-password",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -2233,6 +2367,58 @@
         "sourceProject": "AIPredictiveMaintenance",
         "path": "backend/src/routes/maintenanceSchedules.js:107",
         "route": "/check-overdue",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
+    "name": "Checkpoint",
+    "canonicalKey": "checkpoint",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/connectors/:provider/checkpoint"
+    ],
+    "sourceProjects": [
+      "AIVisualQAInspector"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "backend/governance/router.js:266",
+        "route": "/connectors/:provider/checkpoint",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
+    "name": "Claim",
+    "canonicalKey": "claim",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/integrations/claim"
+    ],
+    "sourceProjects": [
+      "AIVisualQAInspector"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "backend/governance/router.js:331",
+        "route": "/integrations/claim",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
     ]
@@ -2751,7 +2937,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:984",
+        "path": "backend/src/index.js:997",
         "route": "/api/safety/cluster-analysis",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -2759,7 +2945,7 @@
   },
   {
     "name": "Cmms Io T Oee Modules Exist But Real Third",
-    "canonicalKey": "but cmms exist io modules oee real t third",
+    "canonicalKey": "but cmms exist io module oee real t third",
     "aliases": [],
     "kinds": [
       "navigation"
@@ -2973,6 +3159,70 @@
     ]
   },
   {
+    "name": "Connector Failures",
+    "canonicalKey": "connector failure",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/connector-failures"
+    ],
+    "sourceProjects": [
+      "AIManufacturingOps",
+      "AIPredictiveMaintenance",
+      "AIRoboticProcessChoreographer"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/chip-design",
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIRoboticProcessChoreographer",
+        "path": "backend/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRoboticProcessChoreographer",
+        "path": "backend/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIManufacturingOps",
+        "path": "backend/src/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIManufacturingOps",
+        "path": "backend/src/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "backend/src/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "backend/src/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
     "name": "Consolidations",
     "canonicalKey": "consolidation",
     "aliases": [
@@ -3020,6 +3270,7 @@
     "canonicalKey": "contact",
     "aliases": [],
     "kinds": [
+      "navigation",
       "page"
     ],
     "routes": [
@@ -3034,6 +3285,13 @@
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "chip_design",
+        "path": "src/components/SideNav.tsx:162",
+        "route": "",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
       {
         "kind": "page",
         "sourceProject": "chip_design",
@@ -3649,9 +3907,7 @@
       "AIPredictiveMaintenance",
       "AIRoboticProcessChoreographer",
       "AISemiconductorFabYieldOptimizer",
-      "AIVisualQAInspector",
-      "inference-chips-for-agent-workflows",
-      "supply-chain-2-semiconductors"
+      "AIVisualQAInspector"
     ],
     "consolidatedFromApps": [
       "manufacturing-industrial/billof-materials-optimizer",
@@ -3710,20 +3966,6 @@
       },
       {
         "kind": "page",
-        "sourceProject": "inference-chips-for-agent-workflows",
-        "path": "frontend/src/App.tsx:62",
-        "route": "custom-views",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "frontend/src/App.tsx:77",
-        "route": "custom-views",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIManufacturingOps",
         "path": "frontend/src/App.js:360",
         "route": "/custom-views",
@@ -3753,7 +3995,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:287",
+        "path": "frontend/src/App.jsx:286",
         "route": "/custom-views",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -4051,7 +4293,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:288",
+        "path": "backend/src/index.js:301",
         "route": "/api/auth/default-credentials",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -4085,7 +4327,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:159",
+        "path": "frontend/src/App.jsx:158",
         "route": "/defect-classifier",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -4225,7 +4467,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:275",
+        "path": "frontend/src/App.jsx:274",
         "route": "/defect-parameter-correlation",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -4284,7 +4526,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:239",
+        "path": "frontend/src/App.jsx:238",
         "route": "/defect-trend-analytics",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -4358,7 +4600,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:137",
+        "path": "frontend/src/App.jsx:136",
         "route": "/defects",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -4374,6 +4616,32 @@
         "sourceProject": "AIVisualQAInspector",
         "path": "frontend/src/components/common/Sidebar.jsx:42",
         "route": "/defects",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
+    "name": "Demo Credentials",
+    "canonicalKey": "credential demo",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/demo-credentials"
+    ],
+    "sourceProjects": [
+      "AIAssemblyLineVisualInspector"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAssemblyLineVisualInspector",
+        "path": "backend/src/routes/auth.js:10",
+        "route": "/demo-credentials",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
     ]
@@ -4987,12 +5255,21 @@
       "/devices"
     ],
     "sourceProjects": [
+      "AICobotTrainer",
       "AIPredictiveMaintenance"
     ],
     "consolidatedFromApps": [
+      "manufacturing-industrial/billof-materials-optimizer",
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICobotTrainer",
+        "path": "backend/routes/governedOperations.js:8",
+        "route": "/devices",
+        "originApp": "manufacturing-industrial/billof-materials-optimizer"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
@@ -5136,32 +5413,6 @@
     ]
   },
   {
-    "name": "ERP Shared",
-    "canonicalKey": "erp shared",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/erp/ErpShared"
-    ],
-    "sourceProjects": [
-      "AIManufacturingOps"
-    ],
-    "consolidatedFromApps": [
-      "manufacturing-industrial/visual-qa-inspector"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIManufacturingOps",
-        "path": "frontend/src/pages/erp/ErpShared.jsx",
-        "route": "/erp/ErpShared",
-        "originApp": "manufacturing-industrial/visual-qa-inspector"
-      }
-    ]
-  },
-  {
     "name": "Entity Id",
     "canonicalKey": "entity id",
     "aliases": [],
@@ -5172,19 +5423,29 @@
       "/api/uploads/:entity_type/:entity_id",
       "/by-entity/:entityId",
       "/by-from-entity/:entityId",
-      "/by-to-entity/:entityId"
+      "/by-to-entity/:entityId",
+      "/transitions/:entityType/:entityId"
     ],
     "sourceProjects": [
-      "AIManufacturingOps"
+      "AIManufacturingOps",
+      "supply-chain-2-semiconductors"
     ],
     "consolidatedFromApps": [
+      "manufacturing-industrial/chip-design",
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
       {
         "kind": "api",
+        "sourceProject": "supply-chain-2-semiconductors",
+        "path": "backend/routes/traceability.js:14",
+        "route": "/transitions/:entityType/:entityId",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:701",
+        "path": "backend/src/index.js:714",
         "route": "/api/uploads/:entity_type/:entity_id",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -5237,21 +5498,21 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1798",
+        "path": "backend/src/index.js:1811",
         "route": "/api/seed/equipment",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:726",
+        "path": "backend/src/index.js:739",
         "route": "/api/equipment",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:756",
+        "path": "backend/src/index.js:769",
         "route": "/api/equipment",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -5358,6 +5619,127 @@
         "sourceProject": "AIPredictiveMaintenance",
         "path": "frontend/src/pages/EquipmentHealth.js",
         "route": "/EquipmentHealth",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
+    "name": "Erasure Complete",
+    "canonicalKey": "complete erasure",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/erasure-complete"
+    ],
+    "sourceProjects": [
+      "AIVisualQAInspector"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "backend/governance/router.js:238",
+        "route": "/:id/erasure-complete",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
+    "name": "Erasure Request",
+    "canonicalKey": "erasure request",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/erasure-request"
+    ],
+    "sourceProjects": [
+      "AIVisualQAInspector"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "backend/governance/router.js:208",
+        "route": "/:id/erasure-request",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
+    "name": "ERP Shared",
+    "canonicalKey": "erp shared",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/erp/ErpShared"
+    ],
+    "sourceProjects": [
+      "AIManufacturingOps"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIManufacturingOps",
+        "path": "frontend/src/pages/erp/ErpShared.jsx",
+        "route": "/erp/ErpShared",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
+    "name": "Evidence",
+    "canonicalKey": "evidence",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cases/:id/evidence"
+    ],
+    "sourceProjects": [
+      "AIManufacturingOps",
+      "AIPredictiveMaintenance",
+      "AIRoboticProcessChoreographer"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/chip-design",
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIRoboticProcessChoreographer",
+        "path": "backend/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIManufacturingOps",
+        "path": "backend/src/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "backend/src/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
     ]
@@ -5682,21 +6064,21 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1960",
+        "path": "backend/src/index.js:1973",
         "route": "/api/seed/feedback",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:616",
+        "path": "backend/src/index.js:629",
         "route": "/api/feedback",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:646",
+        "path": "backend/src/index.js:659",
         "route": "/api/feedback",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -5808,7 +6190,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:205",
+        "path": "backend/src/index.js:218",
         "route": "/api/auth/forgot-password",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -5843,6 +6225,32 @@
         "sourceProject": "AIVisualQAInspector",
         "path": "backend/routes/mes-alerts.js:63",
         "route": "/from-defect",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
+    "name": "Gap Agentic",
+    "canonicalKey": "agentic gap",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapAgentic"
+    ],
+    "sourceProjects": [
+      "AIManufacturingOps"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIManufacturingOps",
+        "path": "frontend/src/pages/GapAgentic.jsx",
+        "route": "/GapAgentic",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
     ]
@@ -5952,34 +6360,8 @@
     ]
   },
   {
-    "name": "Gap Agentic",
-    "canonicalKey": "agentic gap",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapAgentic"
-    ],
-    "sourceProjects": [
-      "AIManufacturingOps"
-    ],
-    "consolidatedFromApps": [
-      "manufacturing-industrial/visual-qa-inspector"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIManufacturingOps",
-        "path": "frontend/src/pages/GapAgentic.jsx",
-        "route": "/GapAgentic",
-        "originApp": "manufacturing-industrial/visual-qa-inspector"
-      }
-    ]
-  },
-  {
     "name": "Gap Alerts Without Alert",
-    "canonicalKey": "alert alerts gap without",
+    "canonicalKey": "alert gap without",
     "aliases": [
       "Gap Alerts Without Alert Page"
     ],
@@ -6022,7 +6404,7 @@
   },
   {
     "name": "Gap Cmms IOT Oee Modules Exist But Real Third",
-    "canonicalKey": "but cmms exist gap iot modules oee real third",
+    "canonicalKey": "but cmms exist gap iot module oee real third",
     "aliases": [
       "Gap Cmms IOT Oee Modules Exist But Real Third Page"
     ],
@@ -6143,7 +6525,7 @@
   },
   {
     "name": "Gap Limited Integration With Production Line Cameras Only",
-    "canonicalKey": "cameras gap integration limited line only production with",
+    "canonicalKey": "camera gap integration limited line only production with",
     "aliases": [],
     "kinds": [
       "page"
@@ -6168,34 +6550,8 @@
     ]
   },
   {
-    "name": "Gap Limited Integration With Production Line Cameras Only Generic Integrations",
-    "canonicalKey": "cameras gap generic integration limited line only production with",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap-limited-integration-with-production-line-cameras-only-generic-integrations"
-    ],
-    "sourceProjects": [
-      "AIVisualQAInspector"
-    ],
-    "consolidatedFromApps": [
-      "manufacturing-industrial/visual-qa-inspector"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:300",
-        "route": "/gap-limited-integration-with-production-line-cameras-only-generic-integrations",
-        "originApp": "manufacturing-industrial/visual-qa-inspector"
-      }
-    ]
-  },
-  {
     "name": "Gap Limited Notifications Layer",
-    "canonicalKey": "gap layer limited notifications",
+    "canonicalKey": "gap layer limited notification",
     "aliases": [
       "Gap Limited Notifications Layer Page"
     ],
@@ -6309,7 +6665,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:299",
+        "path": "frontend/src/App.jsx:298",
         "route": "/gap-no-automated-root-cause-correlation-ml",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -6368,7 +6724,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:297",
+        "path": "frontend/src/App.jsx:296",
         "route": "/gap-no-computer-vision-for-direct-defect-detection-from",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -6438,7 +6794,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:302",
+        "path": "frontend/src/App.jsx:300",
         "route": "/gap-no-erp-integration-for-rework-scrap-tracking",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -6496,7 +6852,7 @@
   },
   {
     "name": "Gap No Mobile App For Field Technicians Grep 0 React",
-    "canonicalKey": "0 field for gap grep mobile no react technicians",
+    "canonicalKey": "0 field for gap grep mobile no react technician",
     "aliases": [],
     "kinds": [
       "page"
@@ -6529,7 +6885,7 @@
   },
   {
     "name": "Gap No Mobile App For Field Technicians Grep0 React Page",
-    "canonicalKey": "field for gap grep0 mobile no react technicians",
+    "canonicalKey": "field for gap grep0 mobile no react technician",
     "aliases": [],
     "kinds": [
       "page"
@@ -6555,7 +6911,7 @@
   },
   {
     "name": "Gap No Notifications Subsystem",
-    "canonicalKey": "gap no notifications subsystem",
+    "canonicalKey": "gap no notification subsystem",
     "aliases": [],
     "kinds": [
       "page"
@@ -6574,7 +6930,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:305",
+        "path": "frontend/src/App.jsx:303",
         "route": "/gap-no-notifications-subsystem",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -6633,7 +6989,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:298",
+        "path": "frontend/src/App.jsx:297",
         "route": "/gap-no-predictive-quality-scoring-for-upcoming-production-runs",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -6685,7 +7041,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:301",
+        "path": "frontend/src/App.jsx:299",
         "route": "/gap-no-real-time-spc-statistical-process-control-visualization",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -6712,7 +7068,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:303",
+        "path": "frontend/src/App.jsx:301",
         "route": "/gap-no-supplier-quality-management-module",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -6727,15 +7083,12 @@
   },
   {
     "name": "Gap No Webhooks For External Systems",
-    "canonicalKey": "external for gap no system webhook",
-    "aliases": [
-      "Gap No Webhooks For External Systems Page"
-    ],
+    "canonicalKey": "external for gap no webhook",
+    "aliases": [],
     "kinds": [
       "page"
     ],
     "routes": [
-      "/GapNoWebhooksForExternalSystemsPage",
       "/gap-no-webhooks-for-external-systems"
     ],
     "sourceProjects": [
@@ -6758,7 +7111,26 @@
         "path": "frontend/src/components/Sidebar.js:64",
         "route": "/gap-no-webhooks-for-external-systems",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Gap No Webhooks For External Systems Page",
+    "canonicalKey": "external for gap no system webhook",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoWebhooksForExternalSystemsPage"
+    ],
+    "sourceProjects": [
+      "AIPredictiveMaintenance"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
       {
         "kind": "page",
         "sourceProject": "AIPredictiveMaintenance",
@@ -6770,7 +7142,7 @@
   },
   {
     "name": "Gap No Webhooks For Mes Events Beyond The",
-    "canonicalKey": "beyond events for gap mes no the webhooks",
+    "canonicalKey": "beyond event for gap mes no the webhook",
     "aliases": [],
     "kinds": [
       "page"
@@ -6796,7 +7168,7 @@
   },
   {
     "name": "Gap No Webhooks For Mes Events Beyond The Alert",
-    "canonicalKey": "alert beyond events for gap mes no the webhooks",
+    "canonicalKey": "alert beyond event for gap mes no the webhook",
     "aliases": [],
     "kinds": [
       "page"
@@ -6814,7 +7186,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:304",
+        "path": "frontend/src/App.jsx:302",
         "route": "/gap-no-webhooks-for-mes-events-beyond-the-alert",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -6978,7 +7350,7 @@
   },
   {
     "name": "Gap Workorders Without Workorder",
-    "canonicalKey": "gap without workorder workorders",
+    "canonicalKey": "gap without workorder",
     "aliases": [
       "Gap Workorders Without Workorder Page"
     ],
@@ -7521,6 +7893,7 @@
     "routes": [
       "/:id/history",
       "/ai/history",
+      "/cases/:id/history",
       "/history"
     ],
     "sourceProjects": [
@@ -7534,8 +7907,7 @@
       "AISemiconductorFabYieldOptimizer",
       "AIVisualQAInspector",
       "chip_design",
-      "inference-chips-for-agent-workflows",
-      "supply-chain-2-semiconductors"
+      "inference-chips-for-agent-workflows"
     ],
     "consolidatedFromApps": [
       "manufacturing-industrial/billof-materials-optimizer",
@@ -7721,6 +8093,13 @@
       {
         "kind": "api",
         "sourceProject": "AIRoboticProcessChoreographer",
+        "path": "backend/governance/routerFactory.js:136",
+        "route": "/cases/:id/history",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRoboticProcessChoreographer",
         "path": "backend/routes/ai-fleet-sizing.js:77",
         "route": "/history",
         "originApp": "manufacturing-industrial/chip-design"
@@ -7728,7 +8107,7 @@
       {
         "kind": "api",
         "sourceProject": "AIRoboticProcessChoreographer",
-        "path": "backend/routes/ai.js:630",
+        "path": "backend/routes/ai.js:633",
         "route": "/history",
         "originApp": "manufacturing-industrial/chip-design"
       },
@@ -7867,76 +8246,6 @@
       },
       {
         "kind": "api",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "backend/routes/cf-auto-reshuffle-agent.js:79",
-        "route": "/history",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "backend/routes/cf-disaster-risk-overlay.js:79",
-        "route": "/history",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "backend/routes/cf-eccn-live-update.js:79",
-        "route": "/history",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "backend/routes/gap-ai-tier-n-discovery.js:162",
-        "route": "/history",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "backend/routes/gap-ai-wafer-yield-ml.js:79",
-        "route": "/history",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "backend/routes/gap-nonai-edi-sap-connector.js:79",
-        "route": "/history",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "backend/routes/gap-nonai-factory-weather-feed.js:79",
-        "route": "/history",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "backend/routes/gap-nonai-multiparty-dataroom.js:79",
-        "route": "/history",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "backend/routes/gap-nonai-po-generation.js:79",
-        "route": "/history",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "backend/routes/gap-nonai-realtime-allocation.js:79",
-        "route": "/history",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIAssemblyLineVisualInspector",
         "path": "backend/src/routes/aiAnalysis.js:845",
         "route": "/history",
@@ -7975,6 +8284,13 @@
         "sourceProject": "AIAssemblyLineVisualInspector",
         "path": "backend/src/routes/spcStream.js:33",
         "route": "/history",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIManufacturingOps",
+        "path": "backend/src/governance/routerFactory.js:136",
+        "route": "/cases/:id/history",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
@@ -8150,6 +8466,13 @@
         "sourceProject": "AIManufacturingOps",
         "path": "backend/src/routes/vision-quality-inspect.js:92",
         "route": "/history",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "backend/src/governance/routerFactory.js:136",
+        "route": "/cases/:id/history",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
@@ -8409,7 +8732,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:263",
+        "path": "frontend/src/App.jsx:262",
         "route": "/improvement-recommendations",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -8603,6 +8926,32 @@
     ]
   },
   {
+    "name": "Inspection Readiness",
+    "canonicalKey": "inspection readiness",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/inspection-readiness"
+    ],
+    "sourceProjects": [
+      "AIAssemblyLineVisualInspector"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAssemblyLineVisualInspector",
+        "path": "backend/src/routes/runtimeAi.js:9",
+        "route": "/inspection-readiness",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
     "name": "Inspection Rules",
     "canonicalKey": "inspection rule",
     "aliases": [],
@@ -8663,7 +9012,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:129",
+        "path": "frontend/src/App.jsx:128",
         "route": "/inspections",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -8789,7 +9138,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:2130",
+        "path": "backend/src/index.js:2143",
         "route": "/api/ai/inventory-stockout-predict",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -8823,7 +9172,7 @@
   },
   {
     "name": "Limited Notifications Layer",
-    "canonicalKey": "layer limited notifications",
+    "canonicalKey": "layer limited notification",
     "aliases": [],
     "kinds": [
       "navigation"
@@ -8963,7 +9312,7 @@
       {
         "kind": "api",
         "sourceProject": "AIVisualQAInspector",
-        "path": "backend/routes/auth.js:57",
+        "path": "backend/routes/auth.js:60",
         "route": "/logout",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -9294,12 +9643,15 @@
   {
     "name": "Maintenance Schedules",
     "canonicalKey": "maintenance schedule",
-    "aliases": [],
+    "aliases": [
+      "Maintenance Schedules Page"
+    ],
     "kinds": [
       "page"
     ],
     "routes": [
       "/MaintenanceSchedules",
+      "/MaintenanceSchedulesPage",
       "/maintenance-schedules"
     ],
     "sourceProjects": [
@@ -9330,6 +9682,13 @@
         "sourceProject": "AISemiconductorFabYieldOptimizer",
         "path": "frontend/src/pages/Dashboard.js:22",
         "route": "/maintenance-schedules",
+        "originApp": "manufacturing-industrial/billof-materials-optimizer"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AISemiconductorFabYieldOptimizer",
+        "path": "frontend/src/pages/MaintenanceSchedulesPage.js",
+        "route": "/MaintenanceSchedulesPage",
         "originApp": "manufacturing-industrial/billof-materials-optimizer"
       },
       {
@@ -9409,12 +9768,17 @@
       "/me"
     ],
     "sourceProjects": [
+      "AI3DPrintingOptimizer",
       "AIAssemblyLineVisualInspector",
+      "AIBillofMaterialsOptimizer",
       "AICobotTrainer",
       "AIManufacturingOps",
       "AIPredictiveMaintenance",
       "AIRoboticProcessChoreographer",
-      "AIVisualQAInspector"
+      "AISemiconductorFabYieldOptimizer",
+      "AIVisualQAInspector",
+      "inference-chips-for-agent-workflows",
+      "supply-chain-2-semiconductors"
     ],
     "consolidatedFromApps": [
       "manufacturing-industrial/billof-materials-optimizer",
@@ -9424,29 +9788,64 @@
     "evidence": [
       {
         "kind": "api",
+        "sourceProject": "AI3DPrintingOptimizer",
+        "path": "backend/routes/auth.js:43",
+        "route": "/me",
+        "originApp": "manufacturing-industrial/billof-materials-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIBillofMaterialsOptimizer",
+        "path": "server/routes/auth.js:72",
+        "route": "/me",
+        "originApp": "manufacturing-industrial/billof-materials-optimizer"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AICobotTrainer",
-        "path": "backend/routes/auth.js:107",
+        "path": "backend/routes/auth.js:91",
+        "route": "/me",
+        "originApp": "manufacturing-industrial/billof-materials-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISemiconductorFabYieldOptimizer",
+        "path": "backend/routes/auth.js:93",
         "route": "/me",
         "originApp": "manufacturing-industrial/billof-materials-optimizer"
       },
       {
         "kind": "api",
         "sourceProject": "AIRoboticProcessChoreographer",
-        "path": "backend/routes/auth.js:52",
+        "path": "backend/routes/auth.js:70",
+        "route": "/me",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "inference-chips-for-agent-workflows",
+        "path": "backend/routes/auth.js:25",
+        "route": "/me",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "supply-chain-2-semiconductors",
+        "path": "backend/routes/auth.js:25",
         "route": "/me",
         "originApp": "manufacturing-industrial/chip-design"
       },
       {
         "kind": "api",
         "sourceProject": "AIAssemblyLineVisualInspector",
-        "path": "backend/src/routes/auth.js:52",
+        "path": "backend/src/routes/auth.js:68",
         "route": "/me",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:275",
+        "path": "backend/src/index.js:288",
         "route": "/api/auth/me",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -9460,14 +9859,14 @@
       {
         "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
-        "path": "backend/src/routes/auth.js:86",
+        "path": "backend/src/routes/auth.js:88",
         "route": "/me",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIVisualQAInspector",
-        "path": "backend/routes/auth.js:67",
+        "path": "backend/routes/auth.js:70",
         "route": "/me",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -9501,7 +9900,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:251",
+        "path": "frontend/src/App.jsx:250",
         "route": "/mes-alerts",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -9657,7 +10056,7 @@
   },
   {
     "name": "No Mobile App For Field Technicians Grep 0 React",
-    "canonicalKey": "0 field for grep mobile no react technicians",
+    "canonicalKey": "0 field for grep mobile no react technician",
     "aliases": [],
     "kinds": [
       "navigation"
@@ -9681,7 +10080,7 @@
   },
   {
     "name": "No Webhooks For External Systems",
-    "canonicalKey": "external for no webhooks",
+    "canonicalKey": "external for no webhook",
     "aliases": [],
     "kinds": [
       "navigation"
@@ -9780,7 +10179,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:2112",
+        "path": "backend/src/index.js:2125",
         "route": "/api/ai/oee-anomaly-detection",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -9876,7 +10275,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:209",
+        "path": "frontend/src/App.jsx:208",
         "route": "/packaging-optimizer",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -9983,7 +10382,7 @@
   },
   {
     "name": "Parts Forecasting",
-    "canonicalKey": "forecasting parts",
+    "canonicalKey": "forecasting part",
     "aliases": [],
     "kinds": [
       "navigation",
@@ -10024,7 +10423,7 @@
   },
   {
     "name": "Parts Optimizer",
-    "canonicalKey": "optimizer parts",
+    "canonicalKey": "optimizer part",
     "aliases": [],
     "kinds": [
       "api",
@@ -10187,6 +10586,49 @@
         "sourceProject": "AIPredictiveMaintenance",
         "path": "backend/src/routes/ai.js:703",
         "route": "/plan-windows",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
+    "name": "Policy",
+    "canonicalKey": "policy",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/policy"
+    ],
+    "sourceProjects": [
+      "AIManufacturingOps",
+      "AIPredictiveMaintenance",
+      "AIRoboticProcessChoreographer"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/chip-design",
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIRoboticProcessChoreographer",
+        "path": "backend/governance/routerFactory.js:52",
+        "route": "/policy",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIManufacturingOps",
+        "path": "backend/src/governance/routerFactory.js:52",
+        "route": "/policy",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "backend/src/governance/routerFactory.js:52",
+        "route": "/policy",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
     ]
@@ -10447,7 +10889,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1291",
+        "path": "backend/src/index.js:1304",
         "route": "/api/cron/predict-failures",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -10821,7 +11263,7 @@
   },
   {
     "name": "Predictive Parts Ordering",
-    "canonicalKey": "ordering parts predictive",
+    "canonicalKey": "ordering part predictive",
     "aliases": [],
     "kinds": [
       "api",
@@ -10912,7 +11354,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:257",
+        "path": "frontend/src/App.jsx:256",
         "route": "/predictive-quality",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -11079,6 +11521,13 @@
     ],
     "evidence": [
       {
+        "kind": "navigation",
+        "sourceProject": "chip_design",
+        "path": "src/components/SideNav.tsx:161",
+        "route": "",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
         "kind": "page",
         "sourceProject": "chip_design",
         "path": "app/products/page.tsx",
@@ -11095,7 +11544,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:121",
+        "path": "frontend/src/App.jsx:120",
         "route": "/products",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -11146,7 +11595,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:298",
+        "path": "backend/src/index.js:311",
         "route": "/api/auth/profile",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -11298,6 +11747,32 @@
     ]
   },
   {
+    "name": "Quality Advice",
+    "canonicalKey": "advice quality",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/quality-advice"
+    ],
+    "sourceProjects": [
+      "AIVisualQAInspector"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "backend/routes/runtimeAi.js:6",
+        "route": "/quality-advice",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
     "name": "Quality Defect Prediction",
     "canonicalKey": "defect prediction quality",
     "aliases": [],
@@ -11317,7 +11792,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:2096",
+        "path": "backend/src/index.js:2109",
         "route": "/api/ai/quality-defect-prediction",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -11351,7 +11826,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:199",
+        "path": "frontend/src/App.jsx:198",
         "route": "/quality-inspector",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -11470,7 +11945,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:474",
+        "path": "backend/src/index.js:487",
         "route": "/api/notifications/:id/read",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -11517,29 +11992,19 @@
       "api"
     ],
     "routes": [
-      "/anomalies/recent",
-      "/recent"
+      "/anomalies/recent"
     ],
     "sourceProjects": [
-      "AIPredictiveMaintenance",
-      "supply-chain-2-semiconductors"
+      "AIPredictiveMaintenance"
     ],
     "consolidatedFromApps": [
-      "manufacturing-industrial/chip-design",
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "backend/routes/gap-nonai-hts-eccn-lookup.js:72",
-        "route": "/recent",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
-        "path": "backend/src/routes/streams.js:19",
+        "path": "backend/src/routes/streams.js:20",
         "route": "/anomalies/recent",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -11912,20 +12377,32 @@
   {
     "name": "Recommendations",
     "canonicalKey": "recommendation",
-    "aliases": [],
+    "aliases": [
+      "Recommendation"
+    ],
     "kinds": [
       "api"
     ],
     "routes": [
+      "/recommendation",
       "/recommendations"
     ],
     "sourceProjects": [
-      "AIAssemblyLineVisualInspector"
+      "AIAssemblyLineVisualInspector",
+      "supply-chain-2-semiconductors"
     ],
     "consolidatedFromApps": [
+      "manufacturing-industrial/chip-design",
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "supply-chain-2-semiconductors",
+        "path": "backend/routes/runtime-ai.js:5",
+        "route": "/recommendation",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
       {
         "kind": "api",
         "sourceProject": "AIAssemblyLineVisualInspector",
@@ -11955,7 +12432,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:266",
+        "path": "backend/src/index.js:279",
         "route": "/api/auth/refresh",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -11979,6 +12456,7 @@
       "AICobotTrainer",
       "AIManufacturingOps",
       "AIPredictiveMaintenance",
+      "AIRoboticProcessChoreographer",
       "AISemiconductorFabYieldOptimizer",
       "chip_design"
     ],
@@ -11991,23 +12469,30 @@
       {
         "kind": "api",
         "sourceProject": "AIBillofMaterialsOptimizer",
-        "path": "server/routes/auth.js:42",
+        "path": "server/routes/auth.js:43",
         "route": "/register",
         "originApp": "manufacturing-industrial/billof-materials-optimizer"
       },
       {
         "kind": "api",
         "sourceProject": "AICobotTrainer",
-        "path": "backend/routes/auth.js:24",
+        "path": "backend/routes/auth.js:9",
         "route": "/register",
         "originApp": "manufacturing-industrial/billof-materials-optimizer"
       },
       {
         "kind": "api",
         "sourceProject": "AISemiconductorFabYieldOptimizer",
-        "path": "backend/routes/auth.js:11",
+        "path": "backend/routes/auth.js:12",
         "route": "/register",
         "originApp": "manufacturing-industrial/billof-materials-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRoboticProcessChoreographer",
+        "path": "backend/routes/auth.js:9",
+        "route": "/register",
+        "originApp": "manufacturing-industrial/chip-design"
       },
       {
         "kind": "page",
@@ -12019,7 +12504,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:174",
+        "path": "backend/src/index.js:187",
         "route": "/api/auth/register",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -12040,7 +12525,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPredictiveMaintenance",
-        "path": "backend/src/routes/auth.js:55",
+        "path": "backend/src/routes/auth.js:57",
         "route": "/register",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -12081,7 +12566,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:245",
+        "path": "frontend/src/App.jsx:244",
         "route": "/reinspection-scheduler",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -12129,7 +12614,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:219",
+        "path": "frontend/src/App.jsx:218",
         "route": "/report-generator",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -12239,7 +12724,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:149",
+        "path": "frontend/src/App.jsx:148",
         "route": "/reports",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -12342,6 +12827,32 @@
     ]
   },
   {
+    "name": "Retire",
+    "canonicalKey": "retire",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/retire"
+    ],
+    "sourceProjects": [
+      "AIVisualQAInspector"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "backend/governance/router.js:154",
+        "route": "/:id/retire",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
     "name": "Role",
     "canonicalKey": "role",
     "aliases": [
@@ -12374,7 +12885,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:385",
+        "path": "backend/src/index.js:398",
         "route": "/api/admin/users/:id/role",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -12390,23 +12901,35 @@
   {
     "name": "Root Cause",
     "canonicalKey": "cause root",
-    "aliases": [],
+    "aliases": [
+      "Root Causes"
+    ],
     "kinds": [
       "api",
       "navigation",
       "page"
     ],
     "routes": [
+      "/cases/:id/root-causes",
       "/root-cause"
     ],
     "sourceProjects": [
       "AIAssemblyLineVisualInspector",
+      "AISemiconductorFabYieldOptimizer",
       "AIVisualQAInspector"
     ],
     "consolidatedFromApps": [
+      "manufacturing-industrial/billof-materials-optimizer",
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AISemiconductorFabYieldOptimizer",
+        "path": "backend/routes/fabInvestigations.js:27",
+        "route": "/cases/:id/root-causes",
+        "originApp": "manufacturing-industrial/billof-materials-optimizer"
+      },
       {
         "kind": "api",
         "sourceProject": "AIAssemblyLineVisualInspector",
@@ -12424,7 +12947,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:179",
+        "path": "frontend/src/App.jsx:178",
         "route": "/root-cause",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -12474,21 +12997,21 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1819",
+        "path": "backend/src/index.js:1832",
         "route": "/api/seed/routes",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:804",
+        "path": "backend/src/index.js:817",
         "route": "/api/routes",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:834",
+        "path": "backend/src/index.js:847",
         "route": "/api/routes",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -12545,21 +13068,21 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1840",
+        "path": "backend/src/index.js:1853",
         "route": "/api/seed/safety",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:895",
+        "path": "backend/src/index.js:908",
         "route": "/api/safety",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:925",
+        "path": "backend/src/index.js:938",
         "route": "/api/safety",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -12609,7 +13132,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1477",
+        "path": "backend/src/index.js:1490",
         "route": "/api/suppliers/:id/score",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -12895,14 +13418,12 @@
     "routes": [
       "/SearchPage",
       "/api/search",
-      "/search",
-      "search"
+      "/search"
     ],
     "sourceProjects": [
       "AIBillofMaterialsOptimizer",
       "AIManufacturingOps",
-      "inference-chips-for-agent-workflows",
-      "supply-chain-2-semiconductors"
+      "inference-chips-for-agent-workflows"
     ],
     "consolidatedFromApps": [
       "manufacturing-industrial/billof-materials-optimizer",
@@ -12920,34 +13441,6 @@
       {
         "kind": "page",
         "sourceProject": "inference-chips-for-agent-workflows",
-        "path": "frontend/src/App.tsx:52",
-        "route": "search",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "backend/routes/gap-nonai-hts-eccn-lookup.js:15",
-        "route": "/search",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "frontend/src/App.tsx:68",
-        "route": "search",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "inference-chips-for-agent-workflows",
-        "path": "frontend/src/pages/SearchPage.tsx",
-        "route": "/SearchPage",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "supply-chain-2-semiconductors",
         "path": "frontend/src/pages/SearchPage.tsx",
         "route": "/SearchPage",
         "originApp": "manufacturing-industrial/chip-design"
@@ -12955,7 +13448,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1730",
+        "path": "backend/src/index.js:1743",
         "route": "/api/search",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -13274,14 +13767,14 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:332",
+        "path": "backend/src/index.js:345",
         "route": "/api/settings",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:346",
+        "path": "backend/src/index.js:359",
         "route": "/api/settings",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -13355,7 +13848,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:169",
+        "path": "frontend/src/App.jsx:168",
         "route": "/severity-scorer",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -13402,7 +13895,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1587",
+        "path": "backend/src/index.js:1600",
         "route": "/api/reports/shift-handoff",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -13480,21 +13973,21 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1931",
+        "path": "backend/src/index.js:1944",
         "route": "/api/seed/shifts",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:542",
+        "path": "backend/src/index.js:555",
         "route": "/api/shifts",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:572",
+        "path": "backend/src/index.js:585",
         "route": "/api/shifts",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -13679,7 +14172,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:281",
+        "path": "frontend/src/App.jsx:280",
         "route": "/spc-control-chart",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -13737,8 +14230,7 @@
       "AIBillofMaterialsOptimizer",
       "AIManufacturingOps",
       "AIVisualQAInspector",
-      "inference-chips-for-agent-workflows",
-      "supply-chain-2-semiconductors"
+      "inference-chips-for-agent-workflows"
     ],
     "consolidatedFromApps": [
       "manufacturing-industrial/billof-materials-optimizer",
@@ -13762,13 +14254,6 @@
       },
       {
         "kind": "api",
-        "sourceProject": "supply-chain-2-semiconductors",
-        "path": "backend/routes/dashboard.js:5",
-        "route": "/stats",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIAssemblyLineVisualInspector",
         "path": "backend/src/routes/auditTrail.js:7",
         "route": "/stats",
@@ -13784,7 +14269,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:2021",
+        "path": "backend/src/index.js:2034",
         "route": "/api/dashboard/stats",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -13798,7 +14283,7 @@
       {
         "kind": "api",
         "sourceProject": "AIVisualQAInspector",
-        "path": "backend/server.js:96",
+        "path": "backend/server.js:59",
         "route": "/api/stats",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -13836,6 +14321,41 @@
         "sourceProject": "AIVisualQAInspector",
         "path": "backend/routes/ai.js:324",
         "route": "/status",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
+    "name": "Submit",
+    "canonicalKey": "submit",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/submit"
+    ],
+    "sourceProjects": [
+      "AI3DPrintingOptimizer",
+      "AIVisualQAInspector"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/billof-materials-optimizer",
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AI3DPrintingOptimizer",
+        "path": "backend/routes/printPlanWorkflow.js:69",
+        "route": "/:id/submit",
+        "originApp": "manufacturing-industrial/billof-materials-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVisualQAInspector",
+        "path": "backend/governance/router.js:113",
+        "route": "/:id/submit",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
     ]
@@ -14793,6 +15313,32 @@
     ]
   },
   {
+    "name": "Supplier Id",
+    "canonicalKey": "id supplier",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/by-supplier/:supplierId"
+    ],
+    "sourceProjects": [
+      "AIManufacturingOps"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIManufacturingOps",
+        "path": "backend/src/routes/erpFeat_mrp.js:156",
+        "route": "/by-supplier/:supplierId",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
     "name": "Supplier Quality",
     "canonicalKey": "quality supplier",
     "aliases": [],
@@ -14870,7 +15416,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:269",
+        "path": "frontend/src/App.jsx:268",
         "route": "/supplier-quality-score",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -14906,21 +15452,21 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1133",
+        "path": "backend/src/index.js:1146",
         "route": "/api/supply-chain",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1163",
+        "path": "backend/src/index.js:1176",
         "route": "/api/supply-chain",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1882",
+        "path": "backend/src/index.js:1895",
         "route": "/api/seed/supply-chain",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -15025,7 +15571,7 @@
   },
   {
     "name": "Terms Of Service",
-    "canonicalKey": "of service terms",
+    "canonicalKey": "of service term",
     "aliases": [],
     "kinds": [
       "page"
@@ -15156,7 +15702,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:253",
+        "path": "backend/src/index.js:266",
         "route": "/api/auth/verify-email/:token",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -15196,6 +15742,70 @@
     ]
   },
   {
+    "name": "Transitions",
+    "canonicalKey": "transition",
+    "aliases": [
+      "Transition"
+    ],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cases/:id/transition",
+      "/cases/:id/transitions",
+      "/detections/:id/transition"
+    ],
+    "sourceProjects": [
+      "AICobotTrainer",
+      "AIManufacturingOps",
+      "AIPredictiveMaintenance",
+      "AIRoboticProcessChoreographer",
+      "AISemiconductorFabYieldOptimizer"
+    ],
+    "consolidatedFromApps": [
+      "manufacturing-industrial/billof-materials-optimizer",
+      "manufacturing-industrial/chip-design",
+      "manufacturing-industrial/visual-qa-inspector"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICobotTrainer",
+        "path": "backend/routes/governedOperations.js:12",
+        "route": "/detections/:id/transition",
+        "originApp": "manufacturing-industrial/billof-materials-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISemiconductorFabYieldOptimizer",
+        "path": "backend/routes/fabInvestigations.js:36",
+        "route": "/cases/:id/transition",
+        "originApp": "manufacturing-industrial/billof-materials-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRoboticProcessChoreographer",
+        "path": "backend/governance/routerFactory.js:225",
+        "route": "/cases/:id/transitions",
+        "originApp": "manufacturing-industrial/chip-design"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIManufacturingOps",
+        "path": "backend/src/governance/routerFactory.js:225",
+        "route": "/cases/:id/transitions",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPredictiveMaintenance",
+        "path": "backend/src/governance/routerFactory.js:225",
+        "route": "/cases/:id/transitions",
+        "originApp": "manufacturing-industrial/visual-qa-inspector"
+      }
+    ]
+  },
+  {
     "name": "Trend",
     "canonicalKey": "trend",
     "aliases": [],
@@ -15224,7 +15834,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1378",
+        "path": "backend/src/index.js:1391",
         "route": "/api/quality/trends",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -15282,7 +15892,7 @@
       {
         "kind": "page",
         "sourceProject": "AIVisualQAInspector",
-        "path": "frontend/src/App.jsx:189",
+        "path": "frontend/src/App.jsx:188",
         "route": "/trend-tracker",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -15329,7 +15939,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:1759",
+        "path": "backend/src/index.js:1772",
         "route": "/api/export/:type",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -15355,7 +15965,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:686",
+        "path": "backend/src/index.js:699",
         "route": "/api/uploads",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -15431,7 +16041,7 @@
       {
         "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:365",
+        "path": "backend/src/index.js:378",
         "route": "/api/admin/users",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       },
@@ -15927,7 +16537,7 @@
       {
         "kind": "api",
         "sourceProject": "AIVisualQAInspector",
-        "path": "backend/routes/auth.js:76",
+        "path": "backend/routes/auth.js:81",
         "route": "/verify",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }
@@ -16235,7 +16845,7 @@
   },
   {
     "name": "Workorders Without Workorder",
-    "canonicalKey": "without workorder workorders",
+    "canonicalKey": "without workorder",
     "aliases": [],
     "kinds": [
       "navigation"
@@ -16268,25 +16878,16 @@
       "/ws"
     ],
     "sourceProjects": [
-      "AIManufacturingOps",
-      "AIRoboticProcessChoreographer"
+      "AIManufacturingOps"
     ],
     "consolidatedFromApps": [
-      "manufacturing-industrial/chip-design",
       "manufacturing-industrial/visual-qa-inspector"
     ],
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIRoboticProcessChoreographer",
-        "path": "backend/server.js:19",
-        "route": "/ws",
-        "originApp": "manufacturing-industrial/chip-design"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIManufacturingOps",
-        "path": "backend/src/index.js:2059",
+        "path": "backend/src/index.js:2072",
         "route": "/ws",
         "originApp": "manufacturing-industrial/visual-qa-inspector"
       }

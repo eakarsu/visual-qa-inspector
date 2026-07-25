@@ -3,7 +3,7 @@
 Industry: **Manufacturing & Industrial**  
 Specialization: **Visual Qa Inspector**
 
-This standalone application consolidates source-backed workflows into 434 optimized features, including 25 data-backed or AI-enabled views. Its public demo SQLite database contains 228 sanitized seed rows across 12 imported tables.
+This standalone application consolidates source-backed capabilities into 450 optimized features, including 185 visible data-backed or AI-enabled views. Its public demo SQLite database contains 0 sanitized source rows across 0 imported tables and 120 operational workflow records.
 
 ## Run locally
 
@@ -14,35 +14,23 @@ cp .env.example .env
 ./start.sh
 ```
 
-The server listens on `127.0.0.1:4400` by default. OpenRouter is optional and is used only by explicitly labeled AI actions.
-
-## Operations workspace
-
-Open `/workflows` after starting the app. The product includes eight persistent
-domain workflows with validated records, legal state transitions, optimistic
-concurrency, actor-attributed hash-chained audit history, dashboard metrics,
-search and filters, and CSV export. Exact expansion-plan tables and views are
-created automatically when declared in `workflows.json`.
-
-External vendor, government, payer, ERP, device, or data-provider connections
-remain credential-gated and are never reported as connected without a configured
-production endpoint.
+The server listens on `127.0.0.1:4400` by default. Open `/workflows` for the eight operational workflows. OpenRouter is optional and is used only by explicitly labeled AI actions.
 
 ## Validate
 
 ```bash
 python scripts/validate_app.py
 python scripts/smoke_test.py
-python3 -m unittest discover -s _runtime/tests -v
+python -m unittest discover -s _runtime/tests -v
 ```
 
 ## Public demo data
 
-The committed database is a sanitized public demo. Saved AI runs are removed, credential/contact fields are pseudonymized, and local machine paths are normalized. Do not use the development server or sample authentication as production security controls.
+The committed database is a sanitized public demo. Saved AI runs are removed, credential/contact fields are pseudonymized, and local machine paths are normalized. Do not use the development server or sample data as production security controls.
 
 ## Source provenance
 
-Source repository names and evidence paths are retained as provenance metadata; local source checkouts and their environment files are not included.
+Source repository names and relative evidence paths are retained as provenance metadata; local source checkouts and their environment files are not included.
 
 - `AIAssemblyLineVisualInspector`
 - `AIManufacturingOps`
