@@ -25,6 +25,6 @@
     "seededTables": 0,
     "seededRows": 0
   },
-  "visibleFeatureCount": 22,
-  "featureVisibilityMode": "seeded-or-ai"
+  "visibleFeatureCount": 454,
+  "featureVisibilityMode": "all-source-backed"
 }
